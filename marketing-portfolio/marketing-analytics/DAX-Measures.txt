@@ -1,0 +1,19 @@
+New and updated Power BI measures
+
+CTR = DIVIDE([Total Clicks], [Total Impression])
+CPC = DIVIDE([TOTAL AD SPEND], [Total Clicks])
+CPA = DIVIDE([TOTAL AD SPEND], [Total Customers])
+ROAS = DIVIDE([Total Revenue], [TOTAL AD SPEND])
+Conversion = DIVIDE([Total Customers], [Total Leads])
+
+Deduplicated base measure pattern:
+Total Customers =
+SUMX(
+    VALUES('Marketing Team Data'[Event_ID]),
+    CALCULATE(MAX('Marketing Team Data'[Customers]))
+)
+The same pattern is used for impressions, clicks, leads, MQLs, SQLs, ad spend and revenue.
+MAX within an event is safe here because the duplicate rows are exact matches. Conflicting event records would require a data-quality review instead.
+Format CTR and Conversion as percentages and CPC/CPA as INR currency.
+
+The cleaned Excel event workbook retains only unique rows. If refreshing from it, the same measures remain valid.
