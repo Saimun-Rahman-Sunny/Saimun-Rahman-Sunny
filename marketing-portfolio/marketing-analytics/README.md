@@ -2,9 +2,11 @@
 
 # Marketing performance dashboard
 
-**Does a cheaper click mean a cheaper customer?** Across 15 campaigns in this sample, Google Ads cost ₹2.50 per click and Facebook Ads cost ₹1.79. The order reversed when comparing cost per customer. Google’s CPA was **24.3% lower**.
+**Which channel brought in customers at a lower cost?** Google Ads cost more per click than Facebook Ads, but its cost per customer was **24.3% lower**.
 
-[View the five-slide case study](Marketing-Case-Study.pdf) · [Browser dashboard](Marketing-Analytics.html) · [Power BI report](Marketing-Analytics.pbix) · [Channel data](channel-summary.csv) · [Campaign data](campaign-summary.csv)
+[Five-slide case study](Marketing-Case-Study.pdf) · [Power BI report](Marketing-Analytics.pbix) · [Interactive browser version](Marketing-Analytics.html)
+
+To try the dashboard on a phone or laptop, download the HTML file and open it in a browser. The preview below shows that version.
 
 ![Dashboard overview with monthly revenue and spend, conversion funnel and channel scorecard](Preview.png)
 
@@ -21,13 +23,14 @@ Google’s stronger lead conversion makes it worth testing a small increase in h
 
 Email recorded the highest ROAS at 12.10×. Some recipients may already know the brand, so a useful follow-up would be to test an email sequence among comparable groups of warm leads.
 
-## Explore the dashboard
+## Project files
 
-- **Browser** — Open [Marketing-Analytics.html](Marketing-Analytics.html) on GitHub, choose the download button, then open the saved file locally. Filter the data by year, quarter, channel, campaign, device or city. The dashboard has an embedded snapshot and works offline. The recommendations describe the entire period.
-- **Power BI** — Download [Marketing-Analytics.pbix](Marketing-Analytics.pbix) and open it in Power BI Desktop. It includes an overview and two comparison pages. Before refreshing, point the three Excel sources to the matching filenames in [Data](Data/). The model and report structure were inspected programmatically. Desktop rendering and refresh remain unverified.
-- **Excel** — Compare the [original workbooks](Original-Excel/) with the [cleaned workbooks](Data/). In this source, Campaign.xlsx holds channel information and Channel.xlsx holds campaign information.
+- **Power BI** — Open the PBIX file in Power BI Desktop. Before refreshing, point the three Excel sources to [Data](Data/). Desktop rendering and refresh have not been verified.
+- **Excel** — Compare the [original](Original-Excel/) and [cleaned](Data/) workbooks. The source names are reversed. Campaign.xlsx contains channels and Channel.xlsx contains campaigns.
+- **Results** — Browse the [channel summary](channel-summary.csv), [campaign summary](campaign-summary.csv) or [DAX measures](DAX-Measures.txt).
 
-## Reproduce the results
+<details>
+<summary>Data cleaning, calculations and Python instructions</summary>
 
 From this folder, run the following commands with Python 3 installed. They regenerate the two summary CSV files from the original workbooks.
 
@@ -50,6 +53,6 @@ The report spans January 2023 through December 2024. All monetary amounts are in
 
 The [DAX measures](DAX-Measures.txt) count each event ID once in the original embedded data. All ratios use totals for the current selection. Zero denominators return a blank.
 
-## Credit
+</details>
 
-Adapted from [Yaman Kumar’s Marketing Funnel Analysis](https://github.com/Yamankumar445/Marketing-Funnel-Analysis/tree/1437ccc3348de6bc447de2f51cab9e364af238c3) under the [MIT licence](LICENSE). The source project supplied the original report and workbooks. This AI-assisted practice adaptation adds duplicate handling, a revised report design, campaign comparisons, a standalone browser dashboard and proposed experiments. No campaigns were run for this study.
+*Adapted from [Yaman Kumar’s Marketing Funnel Analysis](https://github.com/Yamankumar445/Marketing-Funnel-Analysis/tree/1437ccc3348de6bc447de2f51cab9e364af238c3) · [MIT licence](LICENSE). This practice project adds duplicate checks, campaign comparisons and an offline dashboard.*

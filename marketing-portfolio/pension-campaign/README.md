@@ -14,7 +14,7 @@ Imagine Helen, a former UK employee who has just moved to Lisbon. She can name t
 
 ## The creative idea
 
-**“New address. Old UK pension. Who runs it?”** The opening connects an everyday problem after a move with a specific question. Each carousel slide has one job. Recognise the problem, look for a name, then find the right contact.
+**“New address. Old UK pension. Who runs it?”** The opening connects an everyday problem after a move with a specific question. The three slides help readers recognise the problem, look for a name and find the right contact.
 
 The checklist directs readers to the [UK Pension Tracing Service](https://www.gov.uk/find-pension-contact-details). The service provides contact details. Readers need to ask the scheme about their own pension. The campaign asks people to keep personal information out of public comments.
 
@@ -23,14 +23,14 @@ The checklist directs readers to the [UK Pension Tracing Service](https://www.go
 | Timing | Activity | What to check |
 | --- | --- | --- |
 | Days 1–2 | Publish the LinkedIn carousel and respond to questions. | Visits from the tagged LinkedIn link |
-| Days 3–4 | Send two subject lines to randomly split groups of opted-in subscribers. | Unique clickers per 100 delivered emails |
+| Days 3–4 | Randomly split subscribers into two groups. Send each group the same email with a different subject line. | Unique clickers per 100 delivered emails |
 | Days 5–7 | Publish a follow-up FAQ and review downloads. | Checklist downloads per 100 landing-page visits, by channel |
 
 **Email subject A** — Can you name your old UK pension provider?
 
 **Email subject B** — Moved abroad? Start with an old payslip.
 
-Keep the message, button and delivery time the same. Change only the subject line.
+Send both versions at the same time and compare unique click rates.
 
 ## Illustrative results
 
@@ -42,6 +42,6 @@ This campaign has not been launched. The following numbers demonstrate the repor
 | Email | 80 | 20 | 25% |
 | **Total** | **200** | **38** | **19%** |
 
-LinkedIn brings more visits in this example. Email generates more downloads from fewer visits. The audiences differ, so this comparison cannot establish which channel would perform better for the same readers. The next test would show a checklist preview above the download button and measure the change in download rate.
+In this example, email generates two more downloads despite receiving 40 fewer visits. The audiences differ, so the next test would compare two versions of the same landing page, with and without a checklist preview.
 
-Independent educational concept. [Pension Attention](https://pensionattention.co.uk/resources/) provided format inspiration. The campaign plan is a presentation copy of the Canva slides.
+Independent educational concept. [Pension Attention](https://pensionattention.co.uk/resources/) provided format inspiration.

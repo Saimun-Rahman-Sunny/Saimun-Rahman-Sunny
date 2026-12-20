@@ -10,7 +10,7 @@
 
 ## One customer question
 
-A UK sender has a relative’s UPI ID and wants to know whether bank details are also necessary. The audit follows that question through a transfer page, an earlier LinkedIn post and a competing service’s page.
+Someone in the UK wants to send money to a relative in India. They have the relative’s UPI ID, a payment address, but are unsure whether they also need bank details. The audit follows that question through a transfer page, an earlier LinkedIn post and a competing service’s page.
 
 ## What the review found
 
@@ -38,10 +38,10 @@ These are keyword ideas. Search Console data would help prioritise them.
 
 Keep the current page as the control. Add one link near the calculator in the variant, labelled **“What recipient details do I need?”** It takes readers directly to the recipient FAQ.
 
-Randomly assign eligible visitors to equal groups. Compare the percentage in each group who complete the recipient step. Also check completed transfers so that more FAQ clicks alone cannot count as success. If visits to the guide increase while completion stays flat, review the wording with first-time senders.
+Randomly split eligible visitors into two groups. Compare the percentage who finish entering recipient details, then check how many complete the transfer. If more people open the FAQ but completion stays flat, ask first-time senders which wording they find confusing.
 
 ## Sources and limits
 
 [Wise UK-to-India page](https://wise.com/gb/send-money/send-money-to-india) · [Revolut comparison page](https://www.revolut.com/money-transfer/send-money-to-india/) · [Wise LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:6900085927583318016/)
 
-Independent review of public content. No company affiliation, customer data, live experiments or reported uplift. The PDF is a presentation copy of the Canva slides.
+Independent review of public content. No company affiliation, customer data, live experiments or reported uplift.
