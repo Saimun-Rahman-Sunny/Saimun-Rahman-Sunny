@@ -6,9 +6,11 @@
 
 [Five-slide case study](Marketing-Case-Study.pdf) · [Power BI report](Marketing-Analytics.pbix) · [Interactive browser version](Marketing-Analytics.html)
 
-To try the dashboard on a phone or laptop, download the HTML file and open it in a browser. The preview below shows that version.
+Start with **Overview** for revenue, ad spend, customers and return on ad spend. Open **Channels** to compare costs, **Campaigns** to explore individual campaigns or **Funnel** to see how leads became customers.
 
-![Dashboard overview with monthly revenue and spend, conversion funnel and channel scorecard](Preview.png)
+On a phone, [download the HTML dashboard](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/marketing-analytics/Marketing-Analytics.html) and open the saved file in your browser. It works offline. Choose a year or channel, or tap **Filters** for more options. Tap **Month** to see trends over time.
+
+![Browser overview showing revenue and spending by channel, return on ad spend, click-through rate and acquisition costs](Preview.png)
 
 ## The comparison
 
