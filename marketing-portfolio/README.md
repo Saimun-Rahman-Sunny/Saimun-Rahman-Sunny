@@ -2,7 +2,15 @@
 
 **Saimun Rahman Sunny** · BBA at Parul University · Digital Marketing and Data Analytics
 
-I’m interested in how people decide what to do next, from clicking an email to completing a purchase. These three projects explore that question through copywriting, website design and campaign analysis.
+I’m interested in how people decide what to do next, from clicking an email to completing a purchase. These four projects explore that question through copywriting, website design and campaign analysis.
+
+## [Starbucks | The iced coffee edit](starbucks/)
+
+Two iced coffees have about the same caffeine and a 23 g difference in total sugar. This project turns that comparison into a drink guide, a campaign and a proposed headline test. The Power BI and browser dashboards explore 33 U.S. drinks and three fiscal years of public results.
+
+[Case study](starbucks/Starbucks-Casebook.pdf) · [Campaign video](starbucks/Creative/Iced-Coffee-Edit.mp4?raw=true) · [Power BI files](starbucks/PowerBI/)
+
+[![Starbucks menu dashboard](starbucks/Preview.png)](starbucks/)
 
 ## [New Address, Old Pension](pension-campaign/)
 
@@ -24,4 +32,4 @@ Google Ads had a higher cost per click than Facebook Ads but a **24.3% lower cos
 
 [![Campaign overview with revenue, ad spend and customer acquisition](marketing-analytics/Preview.png)](marketing-analytics/)
 
-*Independent, AI-assisted practice projects. The campaign figures are illustrative, the audit proposes an untested change, and the dashboard uses public sample data. Sources and credits are included with each project.*
+*Independent, AI-assisted practice projects. Starbucks financial and menu data come from public sources. The campaigns are proposals, the audit proposes an untested change, and the dashboard uses public sample data. Sources and credits are included with each project.*

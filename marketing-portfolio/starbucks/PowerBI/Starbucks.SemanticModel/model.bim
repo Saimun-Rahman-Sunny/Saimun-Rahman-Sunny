@@ -1,0 +1,599 @@
+{
+  "name": "Starbucks",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Drinks",
+        "columns": [
+          {
+            "name": "ID",
+            "dataType": "string",
+            "sourceColumn": "ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Drink",
+            "dataType": "string",
+            "sourceColumn": "Drink",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Preparation",
+            "dataType": "string",
+            "sourceColumn": "Preparation",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Protein_g",
+            "dataType": "int64",
+            "sourceColumn": "Protein_g",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Caffeine_mg",
+            "dataType": "int64",
+            "sourceColumn": "Caffeine_mg",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Sugar_g",
+            "dataType": "int64",
+            "sourceColumn": "Sugar_g",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Calories",
+            "dataType": "int64",
+            "sourceColumn": "Calories",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source",
+            "dataType": "string",
+            "sourceColumn": "Source",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Drink count",
+            "expression": "COUNTROWS('Drinks')",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Mean sugar",
+            "expression": "AVERAGE('Drinks'[Sugar_g])",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Mean calories",
+            "expression": "AVERAGE('Drinks'[Calories])",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Mean caffeine",
+            "expression": "AVERAGE('Drinks'[Caffeine_mg])",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Cold Brew mg",
+            "expression": "CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = \"M16\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Iced Latte mg",
+            "expression": "CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = \"M06\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Iced Caramel mg",
+            "expression": "CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = \"M07\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Caramel Frap. mg",
+            "expression": "CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = \"M30\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Pink Drink mg",
+            "expression": "CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = \"M25\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Featured recipes",
+            "expression": "CALCULATE(COUNTROWS('Drinks'), REMOVEFILTERS('Drinks'), 'Drinks'[ID] IN {\"M06\",\"M07\",\"M16\"})",
+            "formatString": "0"
+          },
+          {
+            "name": "Caffeine difference",
+            "expression": "CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = \"M07\") - CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = \"M06\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Sugar difference",
+            "expression": "CALCULATE(MAX('Drinks'[Sugar_g]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = \"M07\") - CALCULATE(MAX('Drinks'[Sugar_g]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = \"M06\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Calories difference",
+            "expression": "CALCULATE(MAX('Drinks'[Calories]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = \"M07\") - CALCULATE(MAX('Drinks'[Calories]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = \"M06\")",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Drinks",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [#\"ID\" = text, #\"Drink\" = text, #\"Category\" = text, #\"Preparation\" = text, #\"Protein_g\" = Int64.Type, #\"Caffeine_mg\" = Int64.Type, #\"Sugar_g\" = Int64.Type, #\"Calories\" = Int64.Type, #\"Source\" = text], {",
+                "        {\"M01\", \"Caffè Latte\", \"Hot espresso\", \"Hot\", 13, 150, 18, 190, \"https://www.starbucks.com/menu/product/407/hot/nutrition\"},",
+                "        {\"M02\", \"Cappuccino\", \"Hot espresso\", \"Hot\", 9, 150, 12, 140, \"https://www.starbucks.com/menu/product/409/hot/nutrition\"},",
+                "        {\"M03\", \"Caramel Macchiato\", \"Hot espresso\", \"Hot\", 10, 150, 33, 250, \"https://www.starbucks.com/menu/product/413/hot/nutrition\"},",
+                "        {\"M04\", \"Cinnamon Dolce Latte\", \"Hot espresso\", \"Hot\", 12, 150, 40, 340, \"https://www.starbucks.com/menu/product/414/hot/nutrition\"},",
+                "        {\"M05\", \"Vanilla Protein Latte\", \"Hot espresso\", \"Hot\", 27, 150, 34, 310, \"https://www.starbucks.com/menu/product/28499/hot/nutrition\"},",
+                "        {\"M06\", \"Iced Caffè Latte\", \"Iced espresso\", \"Iced\", 8, 150, 11, 130, \"https://www.starbucks.com/menu/product/407/iced/nutrition\"},",
+                "        {\"M07\", \"Iced Caramel Macchiato\", \"Iced espresso\", \"Iced\", 10, 150, 34, 250, \"https://www.starbucks.com/menu/product/413/Iced/nutrition\"},",
+                "        {\"M08\", \"Iced Caffè Americano\", \"Iced espresso\", \"Iced\", 1, 225, 0, 15, \"https://www.starbucks.com/menu/product/406/iced/nutrition\"},",
+                "        {\"M09\", \"Iced Caffè Mocha\", \"Iced espresso\", \"Iced\", 10, 175, 30, 350, \"https://www.starbucks.com/menu/product/408/iced/nutrition\"},",
+                "        {\"M10\", \"Iced White Chocolate Mocha\", \"Iced espresso\", \"Iced\", 11, 150, 42, 390, \"https://www.starbucks.com/menu/product/420/Iced/nutrition\"},",
+                "        {\"M11\", \"Iced Shaken Espresso\", \"Iced espresso\", \"Iced\", 4, 225, 14, 100, \"https://www.starbucks.com/menu/product/2123425/iced/nutrition\"},",
+                "        {\"M12\", \"Iced Brown Sugar Oatmilk Shaken Espresso\", \"Iced espresso\", \"Iced\", 2, 255, 15, 150, \"https://www.starbucks.com/menu/product/2123431/iced/nutrition\"},",
+                "        {\"M13\", \"Iced Vanilla Protein Latte\", \"Iced espresso\", \"Iced\", 29, 150, 29, 270, \"https://www.starbucks.com/menu/product/28498/iced/nutrition\"},",
+                "        {\"M14\", \"Medium Roast - Pike Place Roast\", \"Brewed coffee\", \"Hot\", 1, 315, 0, 5, \"https://www.starbucks.com/menu/product/480/hot/nutrition\"},",
+                "        {\"M15\", \"Iced Coffee\", \"Brewed coffee\", \"Iced\", 0, 185, 0, 5, \"https://www.starbucks.com/menu/product/2123863/iced/nutrition\"},",
+                "        {\"M16\", \"Cold Brew\", \"Brewed coffee\", \"Iced\", 0, 205, 0, 5, \"https://www.starbucks.com/menu/product/2121255/iced/nutrition\"},",
+                "        {\"M17\", \"Salted Caramel Cream Cold Brew\", \"Brewed coffee\", \"Iced\", 2, 185, 26, 240, \"https://www.starbucks.com/menu/product/2122795/iced/nutrition\"},",
+                "        {\"M18\", \"Nondairy Salted Caramel Cream Cold Brew\", \"Brewed coffee\", \"Iced\", 2, 185, 19, 150, \"https://www.starbucks.com/menu/product/2123883/iced/nutrition\"},",
+                "        {\"M19\", \"Iced Black Tea\", \"Iced tea\", \"Iced\", 0, 25, 0, 0, \"https://www.starbucks.com/menu/product/457/iced/nutrition\"},",
+                "        {\"M20\", \"Iced Black Tea Lemonade\", \"Iced tea\", \"Iced\", 0, 25, 11, 50, \"https://www.starbucks.com/menu/product/458/iced/nutrition\"},",
+                "        {\"M21\", \"Iced Green Tea\", \"Iced tea\", \"Iced\", 0, 25, 0, 0, \"https://www.starbucks.com/menu/product/459/iced/nutrition\"},",
+                "        {\"M22\", \"Iced Green Tea Lemonade\", \"Iced tea\", \"Iced\", 0, 25, 11, 50, \"https://www.starbucks.com/menu/product/460/iced/nutrition\"},",
+                "        {\"M23\", \"Iced Chai Latte\", \"Iced tea\", \"Iced\", 6, 60, 31, 190, \"https://www.starbucks.com/menu/product/466/Iced/nutrition\"},",
+                "        {\"M24\", \"Iced Matcha Latte\", \"Iced tea\", \"Iced\", 9, 65, 25, 190, \"https://www.starbucks.com/menu/product/468/iced/nutrition\"},",
+                "        {\"M25\", \"Pink Drink\", \"Refreshers\", \"Iced\", 0, 50, 25, 140, \"https://www.starbucks.com/menu/product/2122275/iced/nutrition\"},",
+                "        {\"M26\", \"Strawberry Açaí Refresher\", \"Refreshers\", \"Iced\", 0, 50, 21, 90, \"https://www.starbucks.com/menu/product/2121342/iced/nutrition\"},",
+                "        {\"M27\", \"Mango Strawberry Refresher\", \"Refreshers\", \"Iced\", 0, 50, 28, 130, \"https://www.starbucks.com/menu/product/40475/iced/nutrition\"},",
+                "        {\"M28\", \"Mango Dragonfruit Lemonade Refresher\", \"Refreshers\", \"Iced\", 0, 50, 31, 140, \"https://www.starbucks.com/menu/product/2122726/iced/nutrition\"},",
+                "        {\"M29\", \"Vanilla Bean Crème Frappuccino\", \"Frappuccino\", \"Blended\", 5, 0, 52, 380, \"https://www.starbucks.com/menu/product/440/iced/nutrition\"},",
+                "        {\"M30\", \"Caramel Frappuccino\", \"Frappuccino\", \"Blended\", 4, 90, 54, 380, \"https://www.starbucks.com/menu/product/424/iced/nutrition\"},",
+                "        {\"M31\", \"Strawberry Crème Frappuccino\", \"Frappuccino\", \"Blended\", 5, 0, 51, 370, \"https://www.starbucks.com/menu/product/2122724/iced/nutrition\"},",
+                "        {\"M32\", \"Hot Chocolate\", \"Other hot\", \"Hot\", 14, 25, 37, 370, \"https://www.starbucks.com/menu/product/471/hot/nutrition\"},",
+                "        {\"M33\", \"Vanilla Crème\", \"Other hot\", \"Hot\", 13, 0, 43, 350, \"https://www.starbucks.com/menu/product/873068652/hot/nutrition\"}",
+                "    })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Footprint",
+        "columns": [
+          {
+            "name": "Market",
+            "dataType": "string",
+            "sourceColumn": "Market",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Count",
+            "dataType": "int64",
+            "sourceColumn": "Count",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Coffeehouses",
+            "expression": "SUM('Footprint'[Count])",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Footprint",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [#\"Market\" = text, #\"Count\" = Int64.Type], {",
+                "        {\"United States\", 16781},",
+                "        {\"China\", 8340},",
+                "        {\"Korea\", 2220},",
+                "        {\"United Kingdom\", 1424},",
+                "        {\"Canada\", 1395},",
+                "        {\"Other markets\", 11447}",
+                "    })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Annual",
+        "columns": [
+          {
+            "name": "FY",
+            "dataType": "int64",
+            "sourceColumn": "FY",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Revenue",
+            "dataType": "double",
+            "sourceColumn": "Revenue",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Beverage",
+            "dataType": "double",
+            "sourceColumn": "Beverage",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Food",
+            "dataType": "double",
+            "sourceColumn": "Food",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Other",
+            "dataType": "double",
+            "sourceColumn": "Other",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Advertising",
+            "dataType": "double",
+            "sourceColumn": "Advertising",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Operating",
+            "dataType": "double",
+            "sourceColumn": "Operating",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NetIncome",
+            "dataType": "double",
+            "sourceColumn": "NetIncome",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Owned",
+            "dataType": "int64",
+            "sourceColumn": "Owned",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Licensed",
+            "dataType": "int64",
+            "sourceColumn": "Licensed",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NorthAmerica",
+            "dataType": "double",
+            "sourceColumn": "NorthAmerica",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "International",
+            "dataType": "double",
+            "sourceColumn": "International",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ChannelDevelopment",
+            "dataType": "double",
+            "sourceColumn": "ChannelDevelopment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Corporate",
+            "dataType": "double",
+            "sourceColumn": "Corporate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "US",
+            "dataType": "double",
+            "sourceColumn": "US",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "China",
+            "dataType": "double",
+            "sourceColumn": "China",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "OtherMarkets",
+            "dataType": "double",
+            "sourceColumn": "OtherMarkets",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total USDm",
+            "expression": "SUM('Annual'[Revenue])",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Beverages",
+            "expression": "SUM('Annual'[Beverage])",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Food sales",
+            "expression": "SUM('Annual'[Food])",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Other sales",
+            "expression": "SUM('Annual'[Other])",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "North America",
+            "expression": "SUM('Annual'[NorthAmerica])",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "International sales",
+            "expression": "SUM('Annual'[International])",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Channel",
+            "expression": "SUM('Annual'[ChannelDevelopment])",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Corporate sales",
+            "expression": "SUM('Annual'[Corporate])",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Operating margin",
+            "expression": "DIVIDE(SUM('Annual'[Operating]),[Total USDm])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Latest revenue",
+            "expression": "VAR latestFY = MAX('Annual'[FY]) RETURN CALCULATE(SUM('Annual'[Revenue]), 'Annual'[FY] = latestFY)",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Latest beverage",
+            "expression": "VAR latestFY = MAX('Annual'[FY]) RETURN CALCULATE(SUM('Annual'[Beverage]), 'Annual'[FY] = latestFY)",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Latest advertising",
+            "expression": "VAR latestFY = MAX('Annual'[FY]) RETURN CALCULATE(SUM('Annual'[Advertising]), 'Annual'[FY] = latestFY)",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Latest footprint",
+            "expression": "VAR latestFY = MAX('Annual'[FY]) RETURN CALCULATE(SUM('Annual'[Owned]) + SUM('Annual'[Licensed]), 'Annual'[FY] = latestFY)",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Annual",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [#\"FY\" = Int64.Type, #\"Revenue\" = number, #\"Beverage\" = number, #\"Food\" = number, #\"Other\" = number, #\"Advertising\" = number, #\"Operating\" = number, #\"NetIncome\" = number, #\"Owned\" = Int64.Type, #\"Licensed\" = Int64.Type, #\"NorthAmerica\" = number, #\"International\" = number, #\"ChannelDevelopment\" = number, #\"Corporate\" = number, #\"US\" = number, #\"China\" = number, #\"OtherMarkets\" = number], {",
+                "        {2024, 36176.2, 21883.9, 6749.2, 7543.1, 597.3, 5408.8, 3760.9, 21018, 19181, 27009.5, 7338.9, 1769.8, 58.0, 26707.4, 3008.2, 6460.6},",
+                "        {2025, 37184.4, 22539.9, 7049.9, 7594.6, 869.5, 2936.6, 1856.4, 21514, 19476, 27373.1, 7819.9, 1871.7, 119.7, 27124.7, 3160.8, 6898.9},",
+                "        {2026, 37910.6, 22413.9, 7407.7, 8089.0, 794.3, 3691.1, 2526.7, 13397, 28210, 28897.8, 6744.4, 2172.7, 95.7, 28791.9, 1780.7, 7338.0}",
+                "    })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Quarterly",
+        "columns": [
+          {
+            "name": "Period",
+            "dataType": "string",
+            "sourceColumn": "Period",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Revenue",
+            "dataType": "double",
+            "sourceColumn": "Revenue",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Prior",
+            "dataType": "double",
+            "sourceColumn": "Prior",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "GlobalComp",
+            "dataType": "double",
+            "sourceColumn": "GlobalComp",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "GlobalTransactions",
+            "dataType": "double",
+            "sourceColumn": "GlobalTransactions",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "GlobalTicket",
+            "dataType": "double",
+            "sourceColumn": "GlobalTicket",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "USComp",
+            "dataType": "double",
+            "sourceColumn": "USComp",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "USTransactions",
+            "dataType": "double",
+            "sourceColumn": "USTransactions",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "USTicket",
+            "dataType": "double",
+            "sourceColumn": "USTicket",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "FY26 USDm",
+            "expression": "SUM('Quarterly'[Revenue])",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "FY25 USDm",
+            "expression": "SUM('Quarterly'[Prior])",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "YoY",
+            "expression": "DIVIDE([FY26 USDm] - [FY25 USDm],[FY25 USDm])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "US comp",
+            "expression": "IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[USComp]),100))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Global comp",
+            "expression": "IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[GlobalComp]),100))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "US ticket",
+            "expression": "IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[USTicket]),100))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "US traffic",
+            "expression": "IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[USTransactions]),100))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Global ticket",
+            "expression": "IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[GlobalTicket]),100))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Global traffic",
+            "expression": "IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[GlobalTransactions]),100))",
+            "formatString": "0.0%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Quarterly",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [#\"Period\" = text, #\"Revenue\" = number, #\"Prior\" = number, #\"GlobalComp\" = number, #\"GlobalTransactions\" = number, #\"GlobalTicket\" = number, #\"USComp\" = number, #\"USTransactions\" = number, #\"USTicket\" = number], {",
+                "        {\"Q1\", 9915.1, 9397.8, 4, 3, 1, 4, 3, 1},",
+                "        {\"Q2\", 9531.5, 8761.6, 6.2, 3.8, 2.3, 7.1, 4.3, 2.7},",
+                "        {\"Q3\", 9322.7, 9456.0, 7.9, 4.2, 3.5, 7.9, 4.2, 3.6},",
+                "        {\"Q4\", 9141.2, 9569.0, 7.2, 1.8, 5.2, 7.7, 2.4, 5.2}",
+                "    })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Loyalty",
+        "columns": [
+          {
+            "name": "Period",
+            "dataType": "string",
+            "sourceColumn": "Period",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MembersM",
+            "dataType": "double",
+            "sourceColumn": "MembersM",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source",
+            "dataType": "string",
+            "sourceColumn": "Source",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Active members M",
+            "expression": "SELECTEDVALUE('Loyalty'[MembersM])",
+            "formatString": "#,0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Loyalty",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [#\"Period\" = text, #\"MembersM\" = number, #\"Source\" = text], {",
+                "        {\"Q1 FY26\", 35.5, \"R3\"},",
+                "        {\"11 Nov 2026\", 36.0, \"R1\"}",
+                "    })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

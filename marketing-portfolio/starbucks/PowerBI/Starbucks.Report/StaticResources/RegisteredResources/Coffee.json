@@ -1,0 +1,17 @@
+{
+  "name": "Coffeehouse",
+  "dataColors": [
+    "#00754A",
+    "#368968",
+    "#8EBBA5",
+    "#BF8D47",
+    "#815630",
+    "#CDDBCE"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#133A32",
+  "tableAccent": "#00754A",
+  "good": "#00754A",
+  "neutral": "#BA8142",
+  "bad": "#A13A25"
+}

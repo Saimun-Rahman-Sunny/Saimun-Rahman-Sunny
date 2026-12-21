@@ -1,0 +1,15 @@
+﻿Proposed day,Channel,Action,Check
+1,Web,"Check recipes, 16 fl oz size and official links. Approve claims.",Three working links
+2,QA,"Test mobile, accessibility, print QR, consent and variant assignment. Exclude test users.",Valid test events
+3,Instagram,Publish five carousel frames with accessible descriptions and update profile link.,Unique guide visitors
+4,Instagram Story,Post a flavour poll and use a Story link to the guide.,Story link taps
+5,Community,Record recurring questions on recipes and customisation without user identifiers.,Questions by topic
+6,Email,"Review subject, mobile preview, exclusions and unsubscribe link.",Test email approved
+7,Email,Send to consented adult readers. Use one tagged comparison link.,Unique clickers
+8,Email,Check delivery and opt-outs before adding any more sends.,Unsubscribe rate
+9,Search,"Verify query demand, geography, approved budget and suitable negative terms.",Keyword shortlist
+10,Search,Start approved exact or phrase comparison terms. Keep both landing variants running.,Relevant impressions
+11,Search,Review search terms and exclude irrelevant queries.,Qualified guide visits
+12,Search,Check cost per unique drink clicker and stop at the approved spend cap.,Cost per clicker
+13,Analysis,"Check duplicate visitors, tracking gaps and group sizes.",Clean unique totals
+14,Review,Compare click rates against the pre-set minimum useful difference and sample plan.,"Adopt, iterate or inconclusive"

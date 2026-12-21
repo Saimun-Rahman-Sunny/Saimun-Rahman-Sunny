@@ -1,0 +1,34 @@
+﻿name,cat,prep,kcal,sugar,protein,caff,source,id,oz
+Caffè Latte,Hot espresso,Hot,190,18,13,150,https://www.starbucks.com/menu/product/407/hot/nutrition,M01,16
+Cappuccino,Hot espresso,Hot,140,12,9,150,https://www.starbucks.com/menu/product/409/hot/nutrition,M02,16
+Caramel Macchiato,Hot espresso,Hot,250,33,10,150,https://www.starbucks.com/menu/product/413/hot/nutrition,M03,16
+Cinnamon Dolce Latte,Hot espresso,Hot,340,40,12,150,https://www.starbucks.com/menu/product/414/hot/nutrition,M04,16
+Vanilla Protein Latte,Hot espresso,Hot,310,34,27,150,https://www.starbucks.com/menu/product/28499/hot/nutrition,M05,16
+Iced Caffè Latte,Iced espresso,Iced,130,11,8,150,https://www.starbucks.com/menu/product/407/iced/nutrition,M06,16
+Iced Caramel Macchiato,Iced espresso,Iced,250,34,10,150,https://www.starbucks.com/menu/product/413/Iced/nutrition,M07,16
+Iced Caffè Americano,Iced espresso,Iced,15,0,1,225,https://www.starbucks.com/menu/product/406/iced/nutrition,M08,16
+Iced Caffè Mocha,Iced espresso,Iced,350,30,10,175,https://www.starbucks.com/menu/product/408/iced/nutrition,M09,16
+Iced White Chocolate Mocha,Iced espresso,Iced,390,42,11,150,https://www.starbucks.com/menu/product/420/Iced/nutrition,M10,16
+Iced Shaken Espresso,Iced espresso,Iced,100,14,4,225,https://www.starbucks.com/menu/product/2123425/iced/nutrition,M11,16
+Iced Brown Sugar Oatmilk Shaken Espresso,Iced espresso,Iced,150,15,2,255,https://www.starbucks.com/menu/product/2123431/iced/nutrition,M12,16
+Iced Vanilla Protein Latte,Iced espresso,Iced,270,29,29,150,https://www.starbucks.com/menu/product/28498/iced/nutrition,M13,16
+Medium Roast - Pike Place Roast,Brewed coffee,Hot,5,0,1,315,https://www.starbucks.com/menu/product/480/hot/nutrition,M14,16
+Iced Coffee,Brewed coffee,Iced,5,0,0,185,https://www.starbucks.com/menu/product/2123863/iced/nutrition,M15,16
+Cold Brew,Brewed coffee,Iced,5,0,0,205,https://www.starbucks.com/menu/product/2121255/iced/nutrition,M16,16
+Salted Caramel Cream Cold Brew,Brewed coffee,Iced,240,26,2,185,https://www.starbucks.com/menu/product/2122795/iced/nutrition,M17,16
+Nondairy Salted Caramel Cream Cold Brew,Brewed coffee,Iced,150,19,2,185,https://www.starbucks.com/menu/product/2123883/iced/nutrition,M18,16
+Iced Black Tea,Iced tea,Iced,0,0,0,25,https://www.starbucks.com/menu/product/457/iced/nutrition,M19,16
+Iced Black Tea Lemonade,Iced tea,Iced,50,11,0,25,https://www.starbucks.com/menu/product/458/iced/nutrition,M20,16
+Iced Green Tea,Iced tea,Iced,0,0,0,25,https://www.starbucks.com/menu/product/459/iced/nutrition,M21,16
+Iced Green Tea Lemonade,Iced tea,Iced,50,11,0,25,https://www.starbucks.com/menu/product/460/iced/nutrition,M22,16
+Iced Chai Latte,Iced tea,Iced,190,31,6,60,https://www.starbucks.com/menu/product/466/Iced/nutrition,M23,16
+Iced Matcha Latte,Iced tea,Iced,190,25,9,65,https://www.starbucks.com/menu/product/468/iced/nutrition,M24,16
+Pink Drink,Refreshers,Iced,140,25,0,50,https://www.starbucks.com/menu/product/2122275/iced/nutrition,M25,16
+Strawberry Açaí Refresher,Refreshers,Iced,90,21,0,50,https://www.starbucks.com/menu/product/2121342/iced/nutrition,M26,16
+Mango Strawberry Refresher,Refreshers,Iced,130,28,0,50,https://www.starbucks.com/menu/product/40475/iced/nutrition,M27,16
+Mango Dragonfruit Lemonade Refresher,Refreshers,Iced,140,31,0,50,https://www.starbucks.com/menu/product/2122726/iced/nutrition,M28,16
+Vanilla Bean Crème Frappuccino,Frappuccino,Blended,380,52,5,0,https://www.starbucks.com/menu/product/440/iced/nutrition,M29,16
+Caramel Frappuccino,Frappuccino,Blended,380,54,4,90,https://www.starbucks.com/menu/product/424/iced/nutrition,M30,16
+Strawberry Crème Frappuccino,Frappuccino,Blended,370,51,5,0,https://www.starbucks.com/menu/product/2122724/iced/nutrition,M31,16
+Hot Chocolate,Other hot,Hot,370,37,14,25,https://www.starbucks.com/menu/product/471/hot/nutrition,M32,16
+Vanilla Crème,Other hot,Hot,350,43,13,0,https://www.starbucks.com/menu/product/873068652/hot/nutrition,M33,16

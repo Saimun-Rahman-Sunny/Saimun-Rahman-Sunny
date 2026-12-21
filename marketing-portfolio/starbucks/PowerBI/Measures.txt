@@ -1,0 +1,88 @@
+Drinks
+------------------------------
+
+Drink count = COUNTROWS('Drinks')
+
+Mean sugar = AVERAGE('Drinks'[Sugar_g])
+
+Mean calories = AVERAGE('Drinks'[Calories])
+
+Mean caffeine = AVERAGE('Drinks'[Caffeine_mg])
+
+Cold Brew mg = CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = "M16")
+
+Iced Latte mg = CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = "M06")
+
+Iced Caramel mg = CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = "M07")
+
+Caramel Frap. mg = CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = "M30")
+
+Pink Drink mg = CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = "M25")
+
+Featured recipes = CALCULATE(COUNTROWS('Drinks'), REMOVEFILTERS('Drinks'), 'Drinks'[ID] IN {"M06","M07","M16"})
+
+Caffeine difference = CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = "M07") - CALCULATE(MAX('Drinks'[Caffeine_mg]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = "M06")
+
+Sugar difference = CALCULATE(MAX('Drinks'[Sugar_g]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = "M07") - CALCULATE(MAX('Drinks'[Sugar_g]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = "M06")
+
+Calories difference = CALCULATE(MAX('Drinks'[Calories]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = "M07") - CALCULATE(MAX('Drinks'[Calories]), REMOVEFILTERS('Drinks'), 'Drinks'[ID] = "M06")
+
+Footprint
+------------------------------
+
+Coffeehouses = SUM('Footprint'[Count])
+
+Annual
+------------------------------
+
+Total USDm = SUM('Annual'[Revenue])
+
+Beverages = SUM('Annual'[Beverage])
+
+Food sales = SUM('Annual'[Food])
+
+Other sales = SUM('Annual'[Other])
+
+North America = SUM('Annual'[NorthAmerica])
+
+International sales = SUM('Annual'[International])
+
+Channel = SUM('Annual'[ChannelDevelopment])
+
+Corporate sales = SUM('Annual'[Corporate])
+
+Operating margin = DIVIDE(SUM('Annual'[Operating]),[Total USDm])
+
+Latest revenue = VAR latestFY = MAX('Annual'[FY]) RETURN CALCULATE(SUM('Annual'[Revenue]), 'Annual'[FY] = latestFY)
+
+Latest beverage = VAR latestFY = MAX('Annual'[FY]) RETURN CALCULATE(SUM('Annual'[Beverage]), 'Annual'[FY] = latestFY)
+
+Latest advertising = VAR latestFY = MAX('Annual'[FY]) RETURN CALCULATE(SUM('Annual'[Advertising]), 'Annual'[FY] = latestFY)
+
+Latest footprint = VAR latestFY = MAX('Annual'[FY]) RETURN CALCULATE(SUM('Annual'[Owned]) + SUM('Annual'[Licensed]), 'Annual'[FY] = latestFY)
+
+Quarterly
+------------------------------
+
+FY26 USDm = SUM('Quarterly'[Revenue])
+
+FY25 USDm = SUM('Quarterly'[Prior])
+
+YoY = DIVIDE([FY26 USDm] - [FY25 USDm],[FY25 USDm])
+
+US comp = IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[USComp]),100))
+
+Global comp = IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[GlobalComp]),100))
+
+US ticket = IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[USTicket]),100))
+
+US traffic = IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[USTransactions]),100))
+
+Global ticket = IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[GlobalTicket]),100))
+
+Global traffic = IF(HASONEVALUE('Quarterly'[Period]), DIVIDE(MAX('Quarterly'[GlobalTransactions]),100))
+
+Loyalty
+------------------------------
+
+Active members M = SELECTEDVALUE('Loyalty'[MembersM])
