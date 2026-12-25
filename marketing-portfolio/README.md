@@ -2,68 +2,72 @@
 
 **Saimun Rahman Sunny** · BBA at Parul University · Digital Marketing and Data Analytics
 
-I’m interested in how people decide what to do next, from clicking an email to completing a purchase. These six projects cover email experiments, paid acquisition, organic search and campaign design.
+I design campaigns and use data to understand how people respond. My six projects include social media campaigns, an email experiment and advertising dashboards.
 
-| If you’re interested in… | Start here | What you can try |
-| --- | --- | --- |
-| Campaign strategy and reporting | [Moving to Europe?](moving-to-europe/) | Review two country campaigns, compare headline tests and run the monthly report. |
-| CRM and growth | [Email incrementality](email-lift/) | Compare two email campaigns with a randomised holdout. |
-| Performance marketing | [Marketing analytics](marketing-analytics/) | Move spend between channels within a fixed budget. |
-| Consumer marketing | [The iced coffee edit](starbucks/) | Compare drinks, review the creative and test headline assumptions. |
-| SEO and conversion | [Wise audit](wise-audit/) | Prioritise a set of queries or import a Search Console export locally. |
-| Content and communication | [New Address, Old Pension](pension-campaign/) | Try the checklist and review the seven-day pilot brief. |
+| Project | Question I explored |
+| --- | --- |
+| [Moving to Europe?](moving-to-europe/) | How could a LinkedIn post help someone prepare for a move abroad? |
+| [Retail email experiment](email-lift/) | How many more customers bought something after receiving an email? |
+| [Advertising dashboard](marketing-analytics/) | Which channel cost less per customer? |
+| [Starbucks coffee guide](starbucks/) | What would help a customer choose between two similar drinks? |
+| [Wise website review](wise-audit/) | Can a first-time sender find the details needed for a transfer? |
+| [New Address, Old Pension](pension-campaign/) | Where can someone start if they have lost their pension paperwork? |
 
-**How to explore** · Each project includes a short case study here on GitHub. To use the interactive tools, download an HTML file and open it in a browser. The core tools work offline. External references and linked media require an internet connection.
+## Featured project · Moving to Europe?
 
-## Moving to Europe?
+**Would a pension letter find you in Portugal?** I used this question to design a LinkedIn post, a short video and a checklist for people moving from the UK. I also created a version for people moving to Germany and a Power BI dashboard to show how I would measure the campaign.
 
-Would a pension letter find you in Portugal? This independent concept takes one question from a LinkedIn post through to a moving checklist, a short film and a Power BI report. The simulated test shows why a higher download rate may still need investigation.
+In the simulated test, one headline had a higher download rate. The two versions received uneven traffic, so I would check how visitors were assigned before choosing a headline.
 
-[Explore the case study](moving-to-europe/) · [View the Portugal carousel](moving-to-europe/1-Campaign/Portugal-LinkedIn.pdf) · [Download the Power BI and Python example](moving-to-europe/Analytics-kit.zip?raw=true)
+[Read the case study](moving-to-europe/) · [View the Portugal post](moving-to-europe/1-Campaign/Portugal-LinkedIn.pdf) · [Watch the 60-second video](moving-to-europe/3-Films/01-Old-pension.mp4?raw=true) · [Download the Power BI and Python files](moving-to-europe/Analytics-kit.zip?raw=true)
 
-[![Simulated checklist test comparing two headlines across six months](moving-to-europe/previews/dashboard.jpg)](moving-to-europe/)
+[![Sample dashboard showing checklist downloads for two headlines](moving-to-europe/previews/dashboard.jpg)](moving-to-europe/2-Dashboard/)
 
-## Did the email change buying behaviour?
+## Retail email experiment
 
-In a published, randomised retail experiment, **1.25%** of customers assigned to the men’s collection email bought something, compared with **0.57%** of those assigned to no email. The report estimates how much of the difference could translate into contribution after costs.
+I analysed a published experiment that randomly assigned 64,000 customers to receive one of two emails or no email. **1.25%** of the group assigned the men’s collection email made a purchase, compared with **0.57%** of the group sent no email. That works out to about **68 additional buyers per 10,000 customers** in this experiment.
 
-[Read the analysis](email-lift/) · [Download report](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/email-lift/Email-Lift.html) · [Inspect Python](email-lift/analyse.py)
+[Read the analysis](email-lift/) · [Download the interactive report](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/email-lift/Email-Lift.html) · [View the Python code](email-lift/analyse.py)
 
-[![Purchase rate and estimated incremental spending in the Hillstrom email test](email-lift/Overview.svg)](email-lift/)
+[![Purchase rates for both emails and the group that received no email](email-lift/Overview.svg)](email-lift/)
 
-## Marketing performance dashboard
+## Advertising dashboard
 
-Which channel acquired customers at a lower cost? Explore 15 campaigns, compare 2024 with 2023 and test what a different ₹1 lakh allocation might imply.
+I compared 15 advertising campaigns using sample data. Google Ads cost more per click than Facebook Ads, yet its **cost per customer was 24.3% lower**. The dashboard lets you explore what might happen if you divided a ₹100,000 budget differently.
 
-[Case study](marketing-analytics/Marketing-Case-Study.pdf) · [Download dashboard](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/marketing-analytics/Marketing-Analytics.html) · [Power BI and source files](marketing-analytics/)
+[Read the case study](marketing-analytics/Marketing-Case-Study.pdf) · [Download the dashboard](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/marketing-analytics/Marketing-Analytics.html) · [Explore the Power BI files](marketing-analytics/)
 
-[![Google and Facebook cost per customer](marketing-analytics/Overview.svg)](marketing-analytics/)
+[![Google Ads and Facebook Ads compared by cost per customer](marketing-analytics/Overview.svg)](marketing-analytics/)
 
-## Starbucks | The iced coffee edit
+## Starbucks coffee guide
 
-Two iced coffees have about the same caffeine and a 23 g difference in total sugar. This project turns that observation into a customer guide, a short video, a campaign and a proposed headline test.
+A standard US Grande iced latte and iced caramel macchiato have about the same amount of caffeine. The macchiato has **23 g more sugar**. I used that comparison to make a drink guide, an 18-second video and two headline ideas.
 
-[Read the project](starbucks/) · [Download dashboard](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/starbucks/Dashboard.html) · [Casebook](starbucks/Starbucks-Casebook.pdf) · [Campaign video](starbucks/Creative/Iced-Coffee-Edit.mp4?raw=true) · [Power BI](starbucks/PowerBI/)
+[Explore the project](starbucks/) · [Watch the video](starbucks/Creative/Iced-Coffee-Edit.mp4?raw=true) · [Read the case study](starbucks/Starbucks-Casebook.pdf) · [Download the dashboard](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/starbucks/Dashboard.html) · [View the Power BI project](starbucks/PowerBI/)
 
-[![A comparison of the total sugar in three iced coffees](starbucks/Overview.svg)](starbucks/)
+[![Sugar content of three iced coffees](starbucks/Overview.svg)](starbucks/)
 
-## Wise digital marketing audit
+## Wise website review
 
-Could a first-time sender find the right recipient details before starting a transfer? The audit proposes an FAQ shortcut and a way to test whether it helps people complete the next step.
+I followed the steps a first-time customer might take to send money from the UK to India. I proposed a shortcut to the recipient information and a test to see whether it helps people find the answer sooner.
 
-[Audit](wise-audit/Wise-Audit.pdf) · [Experiment](wise-audit/#proposed-experiment) · [Download query analysis tool](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/wise-audit/Search.html)
+[Read the review](wise-audit/Wise-Audit.pdf) · [See the proposed test](wise-audit/#proposed-experiment) · [Download the search analysis tool](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/wise-audit/Search.html)
 
 ## New Address, Old Pension
 
-Someone has moved abroad and lost their paperwork. A LinkedIn carousel, two email subject lines and a printable landing page help them start with a former employer’s name.
+This seven-day campaign is for people who have already moved abroad and lost track of an old UK workplace pension. I designed a LinkedIn post and a printable checklist that start with one detail the reader may remember — a former employer’s name.
 
-[Campaign plan](pension-campaign/Campaign-Plan.pdf) · [Carousel](pension-campaign/LinkedIn-Carousel.pdf) · [Pilot brief](pension-campaign/Pilot.md) · [Download checklist](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/pension-campaign/Checklist.html)
+[Read the campaign plan](pension-campaign/Campaign-Plan.pdf) · [View the LinkedIn post](pension-campaign/LinkedIn-Carousel.pdf) · [See the seven-day plan](pension-campaign/Pilot.md) · [Download the checklist](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/pension-campaign/Checklist.html)
 
-## More analytical work
+## More data analysis projects
 
-- [Olist · Delivery and customer ratings](https://github.com/Saimun-Rahman-Sunny/Olist-Marketplace-Intelligence-Platform) uses SQL and Python to study customer experience after checkout.
-- [Lavika Trends · Sales and fulfilment](https://github.com/Saimun-Rahman-Sunny/Lavika-Trends-Sales-Analysis) separates delivered order value from cancellations, returns and open orders.
+- [Olist · Delivery and customer ratings](https://github.com/Saimun-Rahman-Sunny/Olist-Marketplace-Intelligence-Platform) explores how delivery experiences relate to customer reviews using SQL and Python.
+- [Lavika Trends · Sales and fulfilment](https://github.com/Saimun-Rahman-Sunny/Lavika-Trends-Sales-Analysis) separates delivered orders from cancellations, returns and open orders.
 
-[Research and design decisions](Research.md) · [Reproducibility checks](Checks.md)
+## About the work
 
-Independent, AI-assisted portfolio. The email project reanalyses an existing experiment. The marketing dashboard uses public sample data. Starbucks and pension campaigns are proposals. The Wise analysis is an independent audit with synthetic search examples. None of these projects represents a commissioned campaign or client result.
+You can read the case studies on GitHub. To use an interactive HTML report, download it and open the saved file in a browser.
+
+These are independent portfolio projects. The analyses use published, sample or simulated data. The campaign proposals have no brand endorsement. I used AI tools to assist with research, writing, design and code.
+
+[Research and design decisions](Research.md) · [How to check the analyses](Checks.md)
