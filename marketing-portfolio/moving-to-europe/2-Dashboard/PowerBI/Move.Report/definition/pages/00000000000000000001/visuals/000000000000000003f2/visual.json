@@ -1,0 +1,247 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "000000000000000003f2",
+  "position": {
+    "x": 20,
+    "y": 510,
+    "width": 1300,
+    "height": 272,
+    "z": 10000,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Country"
+                }
+              },
+              "queryRef": "Moves.Country",
+              "nativeQueryRef": "Country"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Month"
+                }
+              },
+              "queryRef": "Moves.Month",
+              "nativeQueryRef": "Month"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Site sessions"
+                }
+              },
+              "queryRef": "Moves.Site sessions",
+              "nativeQueryRef": "Site sessions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Organic sessions"
+                }
+              },
+              "queryRef": "Moves.Organic sessions",
+              "nativeQueryRef": "Organic sessions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Search impressions"
+                }
+              },
+              "queryRef": "Moves.Search impressions",
+              "nativeQueryRef": "Search impressions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Search clicks"
+                }
+              },
+              "queryRef": "Moves.Search clicks",
+              "nativeQueryRef": "Search clicks"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Search CTR"
+                }
+              },
+              "queryRef": "Moves.Search CTR",
+              "nativeQueryRef": "Search CTR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "LinkedIn impressions"
+                }
+              },
+              "queryRef": "Moves.LinkedIn impressions",
+              "nativeQueryRef": "LinkedIn impressions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "LinkedIn link clicks"
+                }
+              },
+              "queryRef": "Moves.LinkedIn link clicks",
+              "nativeQueryRef": "LinkedIn link clicks"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "LinkedIn CTR"
+                }
+              },
+              "queryRef": "Moves.LinkedIn CTR",
+              "nativeQueryRef": "LinkedIn CTR"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Monthly detail    /    Synthetic figures for discussion'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#123D3C'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFEF9'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

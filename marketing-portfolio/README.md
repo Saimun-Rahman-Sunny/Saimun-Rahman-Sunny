@@ -2,10 +2,11 @@
 
 **Saimun Rahman Sunny** · BBA at Parul University · Digital Marketing and Data Analytics
 
-I’m interested in how people decide what to do next, from clicking an email to completing a purchase. These five projects cover email experiments, paid acquisition, organic search and campaign design.
+I’m interested in how people decide what to do next, from clicking an email to completing a purchase. These six projects cover email experiments, paid acquisition, organic search and campaign design.
 
 | If you’re interested in… | Start here | What you can try |
 | --- | --- | --- |
+| Campaign strategy and reporting | [Moving to Europe?](moving-to-europe/) | Review two country campaigns, compare headline tests and run the monthly report. |
 | CRM and growth | [Email incrementality](email-lift/) | Compare two email campaigns with a randomised holdout. |
 | Performance marketing | [Marketing analytics](marketing-analytics/) | Move spend between channels within a fixed budget. |
 | Consumer marketing | [The iced coffee edit](starbucks/) | Compare drinks, review the creative and test headline assumptions. |
@@ -13,6 +14,14 @@ I’m interested in how people decide what to do next, from clicking an email to
 | Content and communication | [New Address, Old Pension](pension-campaign/) | Try the checklist and review the seven-day pilot brief. |
 
 **How to explore** · Each project includes a short case study here on GitHub. To use the interactive tools, download an HTML file and open it in a browser. The core tools work offline. External references and linked media require an internet connection.
+
+## Moving to Europe?
+
+Would a pension letter find you in Portugal? This independent concept takes one question from a LinkedIn post through to a moving checklist, a short film and a Power BI report. The simulated test shows why a higher download rate may still need investigation.
+
+[Explore the case study](moving-to-europe/) · [View the Portugal carousel](moving-to-europe/1-Campaign/Portugal-LinkedIn.pdf) · [Download the Power BI and Python example](moving-to-europe/Analytics-kit.zip?raw=true)
+
+[![Simulated checklist test comparing two headlines across six months](moving-to-europe/previews/dashboard.jpg)](moving-to-europe/)
 
 ## Did the email change buying behaviour?
 

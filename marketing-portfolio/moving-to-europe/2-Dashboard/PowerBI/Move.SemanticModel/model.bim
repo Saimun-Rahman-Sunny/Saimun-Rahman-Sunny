@@ -1,0 +1,326 @@
+{
+  "name": "Move",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "sourceQueryCulture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Moves",
+        "columns": [
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Country",
+            "dataType": "string",
+            "sourceColumn": "Country",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Sessions",
+            "dataType": "int64",
+            "sourceColumn": "Sessions",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Organic",
+            "dataType": "int64",
+            "sourceColumn": "Organic",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "SearchViews",
+            "dataType": "int64",
+            "sourceColumn": "SearchViews",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "SearchClicks",
+            "dataType": "int64",
+            "sourceColumn": "SearchClicks",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "LinkedViews",
+            "dataType": "int64",
+            "sourceColumn": "LinkedViews",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "LinkedClicks",
+            "dataType": "int64",
+            "sourceColumn": "LinkedClicks",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "LandA",
+            "dataType": "int64",
+            "sourceColumn": "LandA",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "LandB",
+            "dataType": "int64",
+            "sourceColumn": "LandB",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "FileA",
+            "dataType": "int64",
+            "sourceColumn": "FileA",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "FileB",
+            "dataType": "int64",
+            "sourceColumn": "FileB",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Enquiries",
+            "dataType": "int64",
+            "sourceColumn": "Enquiries",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Qualified",
+            "dataType": "int64",
+            "sourceColumn": "Qualified",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Booked",
+            "dataType": "int64",
+            "sourceColumn": "Booked",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Held",
+            "dataType": "int64",
+            "sourceColumn": "Held",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "TaxRequests",
+            "dataType": "int64",
+            "sourceColumn": "TaxRequests",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "TaxDownloads",
+            "dataType": "int64",
+            "sourceColumn": "TaxDownloads",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Demo",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Demo = #table(type table [Month = text, Country = text, Sessions = Int64.Type, Organic = Int64.Type, SearchViews = Int64.Type, SearchClicks = Int64.Type, LinkedViews = Int64.Type, LinkedClicks = Int64.Type, LandA = Int64.Type, LandB = Int64.Type, FileA = Int64.Type, FileB = Int64.Type, Enquiries = Int64.Type, Qualified = Int64.Type, Booked = Int64.Type, Held = Int64.Type, TaxRequests = Int64.Type, TaxDownloads = Int64.Type], {",
+                "{\"2026-05\", \"Portugal\", 3313, 1265, 19185, 451, 12429, 210, 232, 287, 27, 39, 38, 17, 12, 8, 29, 22},",
+                "{\"2026-05\", \"Germany\", 2694, 1137, 29283, 1093, 8557, 205, 193, 227, 30, 31, 24, 12, 9, 6, 23, 18},",
+                "{\"2026-06\", \"Portugal\", 3738, 1465, 29795, 1441, 11025, 92, 283, 274, 42, 34, 41, 25, 20, 15, 30, 23},",
+                "{\"2026-06\", \"Germany\", 2610, 1201, 40625, 1697, 11430, 292, 219, 176, 31, 20, 20, 12, 7, 4, 24, 19},",
+                "{\"2026-07\", \"Portugal\", 3676, 1618, 25614, 878, 10512, 258, 259, 316, 35, 37, 26, 12, 8, 6, 31, 24},",
+                "{\"2026-07\", \"Germany\", 2679, 1322, 26927, 572, 13262, 331, 205, 186, 29, 23, 25, 16, 12, 8, 25, 20},",
+                "{\"2026-08\", \"Portugal\", 3772, 1523, 36514, 1380, 10495, 222, 289, 326, 34, 36, 19, 10, 6, 5, 32, 25},",
+                "{\"2026-08\", \"Germany\", 3002, 1446, 18292, 537, 11403, 269, 205, 246, 32, 30, 18, 10, 7, 5, 26, 21},",
+                "{\"2026-09\", \"Portugal\", 4089, 2102, 30619, 1083, 13712, 194, 275, 329, 37, 40, 33, 14, 8, 6, 33, 26},",
+                "{\"2026-09\", \"Germany\", 3127, 1509, 34119, 1651, 8978, 240, 229, 247, 34, 30, 18, 11, 8, 6, 27, 22},",
+                "{\"2026-10\", \"Portugal\", 4526, 2111, 22219, 970, 9142, 74, 334, 332, 46, 43, 36, 19, 15, 11, 34, 27},",
+                "{\"2026-10\", \"Germany\", 3174, 1543, 23236, 903, 10184, 274, 254, 249, 36, 33, 28, 14, 11, 9, 28, 23}",
+                "  })",
+                "in",
+                "  Demo"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Site sessions",
+            "expression": "SUM(Moves[Sessions])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Organic sessions",
+            "expression": "SUM(Moves[Organic])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Search impressions",
+            "expression": "SUM(Moves[SearchViews])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Search clicks",
+            "expression": "SUM(Moves[SearchClicks])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "LinkedIn impressions",
+            "expression": "SUM(Moves[LinkedViews])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "LinkedIn link clicks",
+            "expression": "SUM(Moves[LinkedClicks])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Sessions A",
+            "expression": "SUM(Moves[LandA])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Sessions B",
+            "expression": "SUM(Moves[LandB])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Downloads A",
+            "expression": "SUM(Moves[FileA])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Downloads B",
+            "expression": "SUM(Moves[FileB])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total enquiries",
+            "expression": "SUM(Moves[Enquiries])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Qualified leads",
+            "expression": "SUM(Moves[Qualified])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Consults booked",
+            "expression": "SUM(Moves[Booked])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Consults held",
+            "expression": "SUM(Moves[Held])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Tax guide requests",
+            "expression": "SUM(Moves[TaxRequests])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Tax guide downloads",
+            "expression": "SUM(Moves[TaxDownloads])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Landing sessions",
+            "expression": "[Sessions A] + [Sessions B]",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Checklist downloads",
+            "expression": "[Downloads A] + [Downloads B]",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Organic share",
+            "expression": "DIVIDE([Organic sessions], [Site sessions])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Search CTR",
+            "expression": "DIVIDE([Search clicks], [Search impressions])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "LinkedIn CTR",
+            "expression": "DIVIDE([LinkedIn link clicks], [LinkedIn impressions])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Download rate",
+            "expression": "DIVIDE([Checklist downloads], [Landing sessions])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Rate A",
+            "expression": "DIVIDE([Downloads A], [Sessions A])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Rate B",
+            "expression": "DIVIDE([Downloads B], [Sessions B])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Qualification rate",
+            "expression": "DIVIDE([Qualified leads], [Total enquiries])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Booking rate",
+            "expression": "DIVIDE([Consults booked], [Qualified leads])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Held per qualified",
+            "expression": "DIVIDE([Consults held], [Qualified leads])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Tax guide download rate",
+            "expression": "DIVIDE([Tax guide downloads], [Tax guide requests])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Attendance rate",
+            "expression": "DIVIDE([Consults held], [Consults booked])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Split check z",
+            "expression": "DIVIDE(ABS([Sessions A] - [Sessions B]), SQRT([Landing sessions]))",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Review status",
+            "expression": "IF([Landing sessions] = 0, \"No test data\", IF([Split check z] >= 2.576, \"Check split\", \"Review quality\"))"
+          }
+        ]
+      }
+    ]
+  }
+}

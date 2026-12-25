@@ -1,0 +1,247 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000bc2",
+  "position": {
+    "x": 20,
+    "y": 510,
+    "width": 1300,
+    "height": 272,
+    "z": 10000,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Country"
+                }
+              },
+              "queryRef": "Moves.Country",
+              "nativeQueryRef": "Country"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Month"
+                }
+              },
+              "queryRef": "Moves.Month",
+              "nativeQueryRef": "Month"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Total enquiries"
+                }
+              },
+              "queryRef": "Moves.Total enquiries",
+              "nativeQueryRef": "Total enquiries"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Qualified leads"
+                }
+              },
+              "queryRef": "Moves.Qualified leads",
+              "nativeQueryRef": "Qualified leads"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Qualification rate"
+                }
+              },
+              "queryRef": "Moves.Qualification rate",
+              "nativeQueryRef": "Qualification rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Consults booked"
+                }
+              },
+              "queryRef": "Moves.Consults booked",
+              "nativeQueryRef": "Consults booked"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Booking rate"
+                }
+              },
+              "queryRef": "Moves.Booking rate",
+              "nativeQueryRef": "Booking rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Consults held"
+                }
+              },
+              "queryRef": "Moves.Consults held",
+              "nativeQueryRef": "Consults held"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Attendance rate"
+                }
+              },
+              "queryRef": "Moves.Attendance rate",
+              "nativeQueryRef": "Attendance rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Moves"
+                    }
+                  },
+                  "Property": "Held per qualified"
+                }
+              },
+              "queryRef": "Moves.Held per qualified",
+              "nativeQueryRef": "Held per qualified"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Monthly detail    /    Synthetic figures for discussion'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#123D3C'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFEF9'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "day": 0,
+    "country": "portugal",
+    "item": "checklist",
+    "status": "draft"
+  },
+  {
+    "day": 2,
+    "country": "portugal",
+    "item": "carousel",
+    "status": "draft"
+  },
+  {
+    "day": 5,
+    "country": "portugal",
+    "item": "pension-film",
+    "status": "draft"
+  },
+  {
+    "day": 9,
+    "country": "portugal",
+    "item": "nif-film",
+    "status": "draft"
+  },
+  {
+    "day": 14,
+    "country": "germany",
+    "item": "checklist",
+    "status": "draft"
+  },
+  {
+    "day": 16,
+    "country": "germany",
+    "item": "carousel",
+    "status": "draft"
+  },
+  {
+    "day": 19,
+    "country": "germany",
+    "item": "tax-id-short",
+    "status": "draft"
+  },
+  {
+    "day": 32,
+    "country": "portugal",
+    "item": "pilot-review",
+    "status": "draft"
+  }
+]

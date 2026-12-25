@@ -1,0 +1,820 @@
+[
+  {
+    "company": "Blevins Franks",
+    "url": "https://www.blevinsfranks.com/",
+    "linkedin": "https://www.linkedin.com/posts/blevins-franks_french-social-charges-what-you-need-to-activity-7496585154770046976-Op5c",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "event": "Events",
+      "video": "Videos"
+    },
+    "number": 1,
+    "position": "British households abroad",
+    "journey": "Country menus connect planning topics with events and publications.",
+    "social_note": "French social charges",
+    "idea": "Offer a next step for people who prefer reading to a call.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Blacktower",
+    "url": "https://www.blacktowerfm.com/",
+    "linkedin": "https://www.linkedin.com/posts/blacktower-financial-management_draft-iht-legislation-on-pensions-still-leaves-activity-7376532587562864640-WzCI",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "video": "Video"
+    },
+    "number": 2,
+    "position": "Cross-border retirement",
+    "journey": "An explanation of the process sits beside expat services and a contact route.",
+    "social_note": "Chair’s pension commentary",
+    "idea": "Explain what happens when an adviser calls.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Spectrum IFA Group",
+    "url": "https://spectrum-ifa.com/contact-us/",
+    "linkedin": "https://www.linkedin.com/company/spectrum-ifa-group/",
+    "category": "Profile",
+    "signals": {
+      "faq": "FAQ"
+    },
+    "number": 3,
+    "position": "European advice network",
+    "journey": "Location links, a client charter and reviews precede the message form.",
+    "social_note": "Regional services",
+    "idea": "Show the relevant location before asking for details.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Chase Buchanan",
+    "url": "https://chasebuchanan.com/",
+    "linkedin": "https://www.linkedin.com/posts/chase-buchanan-ltd_financial-planning-for-expats-in-spain-activity-7441789938473431040-tyUQ",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "video": "Video"
+    },
+    "number": 4,
+    "position": "International wealth",
+    "journey": "Pension comparisons and a team directory lead towards appointments.",
+    "social_note": "Spain planning",
+    "idea": "Compare two reader questions without comparing products.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Holborn Assets",
+    "url": "https://holbornassets.com/contact/",
+    "linkedin": "https://www.linkedin.com/posts/holborn-assets-llc_holborninsights-activity-7444564232274214912-dSLa",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "event": "Webinars",
+      "video": "video",
+      "faq": "Frequently asked questions"
+    },
+    "number": 5,
+    "position": "Global advisory",
+    "journey": "Guides, tools and webinar navigation surround a contact page with several channels.",
+    "social_note": "Market commentary",
+    "idea": "Give each channel a clear purpose.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Progeny",
+    "url": "https://theprogenygroup.com/?splash=thefrygroup",
+    "linkedin": "https://www.linkedin.com/posts/theprogenygroup_charteredfirm-financialplanning-businessgrowth-activity-7387410711481692160-5ZK_",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "video": "Podcasts"
+    },
+    "number": 6,
+    "position": "Integrated planning",
+    "journey": "Tax, legal and planning services share a country selector and enquiry route.",
+    "social_note": "Industry award",
+    "idea": "Tell readers who can handle which question.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Hoxton Wealth",
+    "url": "https://hoxtonwealth.com/how-to-plan-for-retirement/indian-nri-clients",
+    "linkedin": "https://www.linkedin.com/posts/hoxtonwealth_another-5-star-trustpilot-review-activity-7496862243515490304-W4vH",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "event": "Events",
+      "video": "Videos",
+      "faq": "FAQs"
+    },
+    "number": 7,
+    "position": "Mobile professionals",
+    "journey": "An NRI headline appears alongside British expat copy and technical resources.",
+    "social_note": "Adviser review",
+    "idea": "Check the title and body address the same reader.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "deVere Group",
+    "url": "https://www.devere-group.com/",
+    "linkedin": "https://www.linkedin.com/posts/devere-europe_pensions-expatfinance-retirementplanning-activity-7501525200048652288-5sye",
+    "category": "Post",
+    "signals": {
+      "guide": "Guide",
+      "event": "Events"
+    },
+    "number": 8,
+    "position": "International wealth",
+    "journey": "An expat knowledge centre competes with commodities, events and press updates.",
+    "social_note": "Europe • lost pensions",
+    "idea": "Start earlier, when the letter could still reach the reader.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "AES International",
+    "url": "https://www.aesinternational.com/",
+    "linkedin": "https://www.linkedin.com/company/aes-international",
+    "category": "Profile",
+    "signals": {
+      "guide": "Guide",
+      "event": "Event",
+      "video": "Videos"
+    },
+    "number": 9,
+    "position": "Evidence-led advice",
+    "journey": "Life events, fee transparency and a planner invitation give reasons to explore.",
+    "social_note": "Firm profile",
+    "idea": "Link a fee explanation before the meeting request.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Skybound Wealth",
+    "url": "https://www.skyboundwealth.com/",
+    "linkedin": "https://www.linkedin.com/posts/skyboundwealth_when-a-government-starts-eyeing-pensions-activity-7394707659721187328-pxXM",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides"
+    },
+    "number": 10,
+    "position": "Mobile households",
+    "journey": "First-person task prompts lead into services and a callback form.",
+    "social_note": "Pensions and inheritance",
+    "idea": "Test “I’m moving” and “I’ve already moved”.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Abbey Wealth",
+    "url": "https://abbeywealth.com/contact-us/",
+    "linkedin": "https://www.linkedin.com/posts/abbey-wealth_meettheteam-businessconsultant-expatlife-activity-7124817253065203712-vs29",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides"
+    },
+    "number": 11,
+    "position": "EU residents",
+    "journey": "The contact page separates an EU enquiry line, hours and a question form.",
+    "social_note": "Team introduction",
+    "idea": "Show service hours beside the contact choice.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "The Wealth Genesis",
+    "url": "https://www.thewealthgenesis.com/",
+    "linkedin": "https://uk.linkedin.com/company/the-wealth-genesis",
+    "category": "Profile",
+    "signals": {
+      "guide": "Guide",
+      "video": "Video",
+      "faq": "Frequently Asked Questions"
+    },
+    "number": 12,
+    "position": "Expat retirement",
+    "journey": "A flat-fee explanation, case studies and two guides answer distinct objections.",
+    "social_note": "Firm profile",
+    "idea": "Let readers see an example question before booking.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "MyExpatSIPP",
+    "url": "https://www.myexpatsipp.com/",
+    "linkedin": "https://uk.linkedin.com/showcase/my-expat-sipp/",
+    "category": "Profile",
+    "signals": {
+      "faq": "FAQs"
+    },
+    "number": 13,
+    "position": "Non-UK SIPP users",
+    "journey": "The self-service account route is paired with fees and FAQs.",
+    "social_note": "Product showcase",
+    "idea": "Separate record keeping from product decisions.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Harrison Brook",
+    "url": "https://harrisonbrook.com/",
+    "linkedin": "https://uk.linkedin.com/company/harrison-brook",
+    "category": "Profile",
+    "signals": {
+      "guide": "Guide",
+      "event": "event",
+      "video": "Video"
+    },
+    "number": 14,
+    "position": "Expat pension planning",
+    "journey": "A question about deposits sits near video and transfer actions.",
+    "social_note": "Advice profile",
+    "idea": "Use one action per page so readers can predict the next screen.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Beacon Global Advisors",
+    "url": "https://beaconglobaladvisors.com/faqs/",
+    "linkedin": "https://www.linkedin.com/company/beacon-global-advisors",
+    "category": "Profile",
+    "signals": {
+      "guide": "Guides",
+      "event": "EVENTS",
+      "tool": "Calculators",
+      "video": "Videos",
+      "faq": "FAQs"
+    },
+    "number": 15,
+    "position": "Mobile retirees",
+    "journey": "FAQ headings surface trust, client fit and destination tax questions.",
+    "social_note": "Global remit",
+    "idea": "Publish a short “Is this for me?” block.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Portugal Pathways",
+    "url": "https://www.portugalpathways.io/",
+    "linkedin": "https://www.linkedin.com/company/portugal-pathways",
+    "category": "Profile",
+    "signals": {
+      "guide": "Guides",
+      "event": "event",
+      "video": "Videos",
+      "faq": "FAQs"
+    },
+    "number": 16,
+    "position": "Portugal arrivals",
+    "journey": "Visa categories, expert Q&A and events put several decisions in one place.",
+    "social_note": "Portugal relocation",
+    "idea": "Group tasks by stage to keep one page manageable.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "SJB Global",
+    "url": "https://sjb-global.com/contact/",
+    "linkedin": "https://www.linkedin.com/posts/sjb-global_making-sense-of-the-brite-advisors-distribution-activity-7368977245958287362-Pq1n",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "event": "Webinars"
+    },
+    "number": 17,
+    "position": "International planning",
+    "journey": "A contact page opens up pension reviews, retirement and estate topics.",
+    "social_note": "Distribution explainer",
+    "idea": "Use plain words for the topic selector.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Pensions for Expats",
+    "url": "https://www.pensionsforexpats.co.uk/",
+    "linkedin": "",
+    "category": "Unverified",
+    "signals": {
+      "guide": "guide",
+      "tool": "Calculator",
+      "video": "Videos"
+    },
+    "number": 18,
+    "position": "UK pension holders",
+    "journey": "Sector-specific paths for aircrew and offshore workers accompany a free guide.",
+    "social_note": "No clear match",
+    "idea": "Test an employer-memory prompt before any generic form.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Experts for Expats",
+    "url": "https://www.expertsforexpats.com/",
+    "linkedin": "https://www.linkedin.com/posts/expertsforexpats_if-youre-moving-from-the-us-to-the-uk-what-activity-7223685002331385856-Glh5",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "event": "events"
+    },
+    "number": 19,
+    "position": "Relocation help",
+    "journey": "An article library and topic-specific expert introductions offer different levels of help.",
+    "social_note": "US to UK move",
+    "idea": "Let visitors choose between reading and asking.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Creative Planning International",
+    "url": "https://creativeplanning.com/international-wealth-management/us-expat-wealth-management/",
+    "linkedin": "https://www.linkedin.com/posts/creative-planning-international_5-benefits-of-living-in-the-czech-republic-activity-7441834892964896768-dTCg",
+    "category": "Post",
+    "signals": {
+      "guide": "Guide",
+      "event": "Events",
+      "tool": "Calculators",
+      "video": "Podcasts",
+      "faq": "FAQs"
+    },
+    "number": 20,
+    "position": "US citizens abroad",
+    "journey": "A dedicated US expat page combines several planning disciplines around one audience.",
+    "social_note": "Czechia explainer",
+    "idea": "Name both origin and destination when rules depend on them.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "W1M",
+    "url": "https://www.w1m.com/",
+    "linkedin": "https://www.linkedin.com/posts/w1m_wealth-and-investment-management-w1m-activity-7335303102431961089-rHcI",
+    "category": "Post",
+    "signals": {
+      "video": "Podcast"
+    },
+    "number": 21,
+    "position": "International wealth",
+    "journey": "Services and a fund centre give families and investment readers different entrances.",
+    "social_note": "Corporate positioning",
+    "idea": "Keep technical references off the opening screen.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Aisa International",
+    "url": "https://www.aisainternational.cz/",
+    "linkedin": "https://www.linkedin.com/posts/aisa-international-cz_exclusive-interview-by-monika-%C5%A1kubalov%C3%A1-activity-7389697920754769920-7XiW",
+    "category": "Post",
+    "signals": {
+      "event": "Events"
+    },
+    "number": 22,
+    "position": "US and UK expatriates",
+    "journey": "Nationality routes and country links lead into portfolio and fee information.",
+    "social_note": "Czech team interview",
+    "idea": "Pair a local adviser with one reader question.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Forth Capital",
+    "url": "https://www.forthcapital.com/",
+    "linkedin": "https://www.linkedin.com/posts/forth-capital_forthcapital-retirementplanning-activity-7421454243527622656-jnI0",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides"
+    },
+    "number": 23,
+    "position": "Mobile retirees",
+    "journey": "Goal labels separate wealth and pensions, with UK and Swiss pension routes.",
+    "social_note": "Retirement confidence",
+    "idea": "Use one familiar goal before introducing terminology.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Alexander Peter",
+    "url": "https://www.alexanderpeter.com/",
+    "linkedin": "https://www.linkedin.com/company/alexander-peter-wealth-management",
+    "category": "Profile",
+    "signals": {
+      "guide": "Guides",
+      "event": "Webinars"
+    },
+    "number": 24,
+    "position": "Overseas UK savers",
+    "journey": "Regional navigation, team information and pension types frame the advice journey.",
+    "social_note": "Wealth profile",
+    "idea": "Check geographical fit before showing the enquiry link.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "efpg",
+    "url": "https://www.efpg.es/",
+    "linkedin": "https://www.linkedin.com/posts/efpg-insurance-brokers_homeinsurance-spain-protectyourhome-activity-7313953362952052736-cH2j",
+    "category": "Post",
+    "signals": {
+      "faq": "FAQ"
+    },
+    "number": 25,
+    "position": "Spain insurance",
+    "journey": "A plain list of cover categories supports a fast travel insurance action.",
+    "social_note": "Home insurance",
+    "idea": "Reserve speed claims for measured experiences.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Plan First Wealth",
+    "url": "https://planfirstwealth.com/",
+    "linkedin": "https://www.linkedin.com/company/plan-first-wealth",
+    "category": "Profile",
+    "signals": {
+      "guide": "Guides",
+      "event": "webinar",
+      "video": "Video",
+      "faq": "FAQs"
+    },
+    "number": 26,
+    "position": "British expats",
+    "journey": "Personal experience is backed by case studies, a process page and a pricing route.",
+    "social_note": "Cross-border profile",
+    "idea": "Use a real, approved adviser story with explicit permission.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Walkner Condon",
+    "url": "https://usexpatinvesting.com/",
+    "linkedin": "https://www.linkedin.com/posts/walkner-condon-financial-advisors-llc_walknercondon-financialplanning-rothira-activity-7511457193892700160-0yPu",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "event": "event",
+      "video": "Podcast",
+      "faq": "FAQ"
+    },
+    "number": 27,
+    "position": "Americans overseas",
+    "journey": "Meeting access and secure file submission appear as separate actions.",
+    "social_note": "Product analysis",
+    "idea": "Keep document exchange out of public lead forms.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Dunhill Financial / DF-Direct",
+    "url": "https://www.dunhillfinancial.com/",
+    "linkedin": "https://www.linkedin.com/posts/dunhill-financial-llc_americansabroad-expatfinance-wealthmanagement-activity-7502747424029941761-dc_m",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "event": "Events",
+      "faq": "FAQ"
+    },
+    "number": 28,
+    "position": "International investors",
+    "journey": "Resource links are separated by country, next to planning and direct service routes.",
+    "social_note": "France banking news",
+    "idea": "Maintain a source owner for each local sheet.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "Pensionfriend",
+    "url": "https://pensionfriend.de/en/",
+    "linkedin": "https://de.linkedin.com/company/pensionfriend",
+    "category": "Profile",
+    "signals": {
+      "tool": "Calculators",
+      "faq": "FAQs"
+    },
+    "number": 29,
+    "position": "German retirement",
+    "journey": "Calculators, a white paper and audiences from parents to expats support deeper research.",
+    "social_note": "German pension profile",
+    "idea": "Test a paper checklist before a complex calculator.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "PerFinEx",
+    "url": "https://perfinex.de/",
+    "linkedin": "https://www.linkedin.com/posts/perfinexgermany_we-are-thrilled-to-announce-our-exciting-activity-7054831091454488577-gGsc",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "event": "Webinar",
+      "tool": "Calculator"
+    },
+    "number": 30,
+    "position": "Expats in Germany",
+    "journey": "German insurance and pension guides sit under an interest-led selector.",
+    "social_note": "Partnership news",
+    "idea": "Use the local term and English explanation together.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "FRESH",
+    "url": "https://fresh-legal.com",
+    "linkedin": "https://www.linkedin.com/posts/fresh-legal-group_article-tax-benefits-for-long-term-rentals-activity-7382098553327730688-2-T4",
+    "category": "Post",
+    "signals": {
+      "guide": "guide",
+      "tool": "Checker",
+      "video": "Videos"
+    },
+    "number": 31,
+    "position": "Portugal tax and legal",
+    "journey": "A named tax topic leads to an eligibility checker and service booking.",
+    "social_note": "Rental taxation",
+    "idea": "Offer a neutral question list without ruling on eligibility.",
+    "segment": "Cross-border ecosystem"
+  },
+  {
+    "company": "UBS",
+    "url": "https://www.ubs.com/global/en/wealthmanagement.html",
+    "linkedin": "https://www.linkedin.com/company/ubs",
+    "category": "Profile",
+    "signals": {
+      "event": "Events"
+    },
+    "number": 32,
+    "position": "Global private wealth",
+    "journey": "Login choices, locations and fraud guidance precede wealth services.",
+    "social_note": "Global profile",
+    "idea": "Make the official contact route easy to verify.",
+    "segment": "Wealth and pensions"
+  },
+  {
+    "company": "Rathbones",
+    "url": "https://www.rathbones.com/en-gb/wealth-management",
+    "linkedin": "https://www.linkedin.com/company/rathbones-group-plc/",
+    "category": "Profile",
+    "signals": {
+      "event": "webinar",
+      "video": "video"
+    },
+    "number": 33,
+    "position": "Private client investing",
+    "journey": "Location, client groups and planning pages segment an extensive navigation.",
+    "social_note": "Wealth profile",
+    "idea": "Keep one audience visible after the country selection.",
+    "segment": "Wealth and pensions"
+  },
+  {
+    "company": "St. James’s Place",
+    "url": "https://www.sjp.co.uk/",
+    "linkedin": "https://uk.linkedin.com/company/st-james-s-place",
+    "category": "Profile",
+    "signals": {
+      "guide": "guide",
+      "tool": "calculator",
+      "faq": "FAQs"
+    },
+    "number": 34,
+    "position": "Life-stage advice",
+    "journey": "Home purchase and bereavement paths pair tasks with calculators and guides.",
+    "social_note": "Personal advice",
+    "idea": "Let an everyday event set the headline.",
+    "segment": "Wealth and pensions"
+  },
+  {
+    "company": "Quilter",
+    "url": "https://www.quilter.com/",
+    "linkedin": "https://www.linkedin.com/company/quilterplc",
+    "category": "Profile",
+    "signals": {},
+    "number": 35,
+    "position": "Advice platform",
+    "journey": "The navigation separates reasons for advice from finding an adviser.",
+    "social_note": "Group profile",
+    "idea": "Answer “Why talk?” before “Book”.",
+    "segment": "Wealth and pensions"
+  },
+  {
+    "company": "Fidelity International",
+    "url": "https://www.fidelity.co.uk/",
+    "linkedin": "https://www.linkedin.com/company/fidelity-international",
+    "category": "Profile",
+    "signals": {
+      "guide": "Guides",
+      "event": "event",
+      "tool": "calculator"
+    },
+    "number": 36,
+    "position": "Retail investing",
+    "journey": "Several account options sit behind distinct workplace and adviser routes.",
+    "social_note": "Investment profile",
+    "idea": "Give existing clients a separate service path.",
+    "segment": "Wealth and pensions"
+  },
+  {
+    "company": "Hargreaves Lansdown",
+    "url": "https://www.hl.co.uk/",
+    "linkedin": "https://www.linkedin.com/posts/hargreaves-lansdown_hargreaves-lansdown-activity-7416516608132804608-a-XA",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "tool": "calculator"
+    },
+    "number": 37,
+    "position": "UK savers",
+    "journey": "Question-led copy sits alongside account comparison and joining actions.",
+    "social_note": "Corporate post",
+    "idea": "Test a concrete question against a descriptive headline.",
+    "segment": "Wealth and pensions"
+  },
+  {
+    "company": "Vanguard UK",
+    "url": "https://www.vanguardinvestor.co.uk/",
+    "linkedin": "https://www.linkedin.com/company/vanguard-uk-europe",
+    "category": "Profile",
+    "signals": {},
+    "number": 38,
+    "position": "Long-term investors",
+    "journey": "Fee and support explanations sit near a guided selection route.",
+    "social_note": "UK / Europe profile",
+    "idea": "Offer short explanations with links to more depth.",
+    "segment": "Wealth and pensions"
+  },
+  {
+    "company": "PensionBee",
+    "url": "https://www.pensionbee.com/uk",
+    "linkedin": "https://www.linkedin.com/posts/pensionbee_struggle-with-impulse-spending-your-pension-activity-7356716375513415681-22nQ",
+    "category": "Post",
+    "signals": {
+      "guide": "guide",
+      "tool": "Calculators",
+      "video": "Podcast",
+      "faq": "FAQs"
+    },
+    "number": 39,
+    "position": "Pension administration",
+    "journey": "Action verbs organise contribution, withdrawal and consolidation with fee links.",
+    "social_note": "Impulse spending",
+    "idea": "Give the reader a verb they can act on today.",
+    "segment": "Wealth and pensions"
+  },
+  {
+    "company": "Moneyfarm",
+    "url": "https://www.moneyfarm.com/uk/",
+    "linkedin": "https://www.linkedin.com/company/moneyfarm/",
+    "category": "Profile",
+    "signals": {
+      "tool": "Calculator",
+      "faq": "FAQs"
+    },
+    "number": 40,
+    "position": "Digital investing",
+    "journey": "Managed and self-directed routes appear alongside risk information.",
+    "social_note": "European profile",
+    "idea": "Keep qualifications close to the claim.",
+    "segment": "Wealth and pensions"
+  },
+  {
+    "company": "HSBC Expat",
+    "url": "https://www.expat.hsbc.com/help/supporting-your-needs/",
+    "linkedin": "https://www.linkedin.com/posts/hsbc-international-wealth-and-premier-banking_open-an-hsbc-expat-account-activity-7381325501002326016-4q05",
+    "category": "Post",
+    "signals": {
+      "guide": "guides",
+      "tool": "calculator"
+    },
+    "number": 41,
+    "position": "Cross-border banking",
+    "journey": "Support starts with whether the reader already uses each service.",
+    "social_note": "Expat account post",
+    "idea": "Separate first-time movers from existing clients.",
+    "segment": "Relocation and services"
+  },
+  {
+    "company": "Lloyds International",
+    "url": "https://www.lloydsbank.com/international.html",
+    "linkedin": "https://www.linkedin.com/posts/lloyds-bank-international_international-money-mover-activity-7490723280081907712-e0T9",
+    "category": "Post",
+    "signals": {
+      "guide": "Guides",
+      "event": "events",
+      "faq": "FAQs"
+    },
+    "number": 42,
+    "position": "International banking",
+    "journey": "Eligibility links and separate currency logins reduce ambiguity about audience.",
+    "social_note": "International transfers",
+    "idea": "Check audience restrictions before publishing a route.",
+    "segment": "Relocation and services"
+  },
+  {
+    "company": "Wise",
+    "url": "https://wise.com/gb/",
+    "linkedin": "https://www.linkedin.com/posts/wiseaccount_investing-money-usexpats-activity-7427712062010732545-UgAb",
+    "category": "Post",
+    "signals": {
+      "guide": "guide"
+    },
+    "number": 43,
+    "position": "Relocation payments",
+    "journey": "Specific transfer tasks sit alongside a pathway for people changing countries.",
+    "social_note": "US expat conference",
+    "idea": "Connect a practical task to an optional expert event.",
+    "segment": "Relocation and services"
+  },
+  {
+    "company": "N26",
+    "url": "https://n26.com/en-eu/",
+    "linkedin": "https://www.linkedin.com/posts/n26_n26-loveyourbank-activity-7411695652306419712-LFtP",
+    "category": "Post",
+    "signals": {
+      "guide": "Guide",
+      "tool": "calculators",
+      "video": "video"
+    },
+    "number": 44,
+    "position": "Digital banking",
+    "journey": "Plan comparison separates personal and freelancer options before opening an account.",
+    "social_note": "Business update",
+    "idea": "Compare moving stages in plain language.",
+    "segment": "Relocation and services"
+  },
+  {
+    "company": "bunq",
+    "url": "https://www.bunq.com/",
+    "linkedin": "https://in.linkedin.com/company/bunq",
+    "category": "Profile",
+    "signals": {
+      "video": "video"
+    },
+    "number": 45,
+    "position": "Mobile banking",
+    "journey": "The first split is personal or business, followed by account features.",
+    "social_note": "Bank profile",
+    "idea": "Keep the first choice simple and reversible.",
+    "segment": "Relocation and services"
+  },
+  {
+    "company": "Currencies Direct",
+    "url": "https://www.currenciesdirect.com/en-gb/",
+    "linkedin": "https://in.linkedin.com/company/currencies-direct",
+    "category": "Profile",
+    "signals": {
+      "guide": "Guide"
+    },
+    "number": 46,
+    "position": "Currency transfers",
+    "journey": "A quote form appears beside routes for occasional and recurring transfers.",
+    "social_note": "Transfer profile",
+    "idea": "Explain what the reader receives before any fields.",
+    "segment": "Relocation and services"
+  },
+  {
+    "company": "Expatica",
+    "url": "https://www.expatica.com/",
+    "linkedin": "https://in.linkedin.com/company/expatica-communications",
+    "category": "Profile",
+    "signals": {
+      "guide": "guide",
+      "tool": "Calculator"
+    },
+    "number": 47,
+    "position": "Living abroad",
+    "journey": "Country navigation and editorial discovery connect to ongoing updates.",
+    "social_note": "Expat publishing",
+    "idea": "Use the same country labels in search, posts and guides.",
+    "segment": "Relocation and services"
+  },
+  {
+    "company": "Allianz Care",
+    "url": "https://www.allianzcare.com/en.html",
+    "linkedin": "https://www.linkedin.com/company/allianz-care",
+    "category": "Profile",
+    "signals": {
+      "guide": "guide",
+      "tool": "Calculator",
+      "video": "Podcast",
+      "faq": "FAQ"
+    },
+    "number": 48,
+    "position": "Global health cover",
+    "journey": "Audience routes include students and families, with language and contact choices.",
+    "social_note": "Health division",
+    "idea": "State the language of the linked official service.",
+    "segment": "Relocation and services"
+  },
+  {
+    "company": "Fluent Finance Abroad",
+    "url": "https://www.fluentfinanceabroad.com/",
+    "linkedin": "https://www.linkedin.com/posts/fluent-finance-abroad_current-trends-in-the-spanish-mortgage-market-activity-7462801951513276416-sN2D",
+    "category": "Post",
+    "signals": {
+      "guide": "guide",
+      "tool": "Calculator",
+      "video": "Videos",
+      "faq": "Frequently Asked Questions"
+    },
+    "number": 49,
+    "position": "Spanish borrowing",
+    "journey": "Non-resident, US and age-specific mortgage routes expose distinct search intentions.",
+    "social_note": "Spain market update",
+    "idea": "Add a descriptive title for each relevant audience.",
+    "segment": "Relocation and services"
+  },
+  {
+    "company": "Feather",
+    "url": "https://feather-insurance.com/",
+    "linkedin": "https://www.linkedin.com/company/feather-insurance",
+    "category": "Profile",
+    "signals": {
+      "guide": "guide",
+      "event": "event",
+      "tool": "assessment",
+      "faq": "FAQ"
+    },
+    "number": 50,
+    "position": "Expat insurance",
+    "journey": "Short coverage labels are supported by an assessment for uncertain visitors.",
+    "social_note": "Insurance profile",
+    "idea": "Give uncertain readers a safe starting task.",
+    "segment": "Relocation and services"
+  }
+]
