@@ -4,7 +4,7 @@
 
 **Can a first-time sender find out which details they need before starting a UK-to-India transfer?**
 
-[Open the eight-slide audit](Wise-Audit.pdf)
+[Open the eight-slide audit](Wise-Audit.pdf) · [Download the query analysis tool](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/wise-audit/Search.html)
 
 [![Wise digital marketing audit cover](cover.png)](Wise-Audit.pdf)
 
@@ -33,6 +33,16 @@ These are keyword ideas. Search Console data would help prioritise them.
 > Sending money to family in India? Already have their UPI ID? Check which details you need before you start.
 
 **Proposed link text** — Compare UPI and bank details
+
+## Try the search tool
+
+Open the saved HTML. With the default **synthetic** data, the recipient-details query has 6,800 impressions and 76 clicks. A hypothetical 5% CTR would imply 340 clicks, a gap of 264. This is a scenario for prioritising page reviews. No Wise search volumes or rankings are available.
+
+1. Filter by position and type “UPI” to focus on one intent.
+2. Vary the target CTR or minimum impressions. Compare the shortlist and export it.
+3. For a real site you manage, select a single target page, country, device and date range in Search Console. Export its English Queries.csv and load it locally. The tool reads Query or Top queries, Clicks, Impressions and Position. The CSV stays in the browser.
+
+The target is an analyst assumption. A page with a low CTR at a strong position merits a title and snippet check. For positions beyond the first ten results, first review whether the content answers the search. Actual click potential depends on competition, intent and the result layout. See [Google’s query analysis](https://developers.google.com/search/docs/monitor-debug/bubble-chart-analysis).
 
 ## Proposed experiment
 

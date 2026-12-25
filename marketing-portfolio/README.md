@@ -2,34 +2,59 @@
 
 **Saimun Rahman Sunny** · BBA at Parul University · Digital Marketing and Data Analytics
 
-I’m interested in how people decide what to do next, from clicking an email to completing a purchase. These four projects explore that question through copywriting, website design and campaign analysis.
+I’m interested in how people decide what to do next, from clicking an email to completing a purchase. These five projects cover email experiments, paid acquisition, organic search and campaign design.
 
-## [Starbucks | The iced coffee edit](starbucks/)
+| If you’re interested in… | Start here | What you can try |
+| --- | --- | --- |
+| CRM and growth | [Email incrementality](email-lift/) | Compare two email campaigns with a randomised holdout. |
+| Performance marketing | [Marketing analytics](marketing-analytics/) | Move spend between channels within a fixed budget. |
+| Consumer marketing | [The iced coffee edit](starbucks/) | Compare drinks, review the creative and test headline assumptions. |
+| SEO and conversion | [Wise audit](wise-audit/) | Prioritise a set of queries or import a Search Console export locally. |
+| Content and communication | [New Address, Old Pension](pension-campaign/) | Try the checklist and review the seven-day pilot brief. |
 
-Two iced coffees have about the same caffeine and a 23 g difference in total sugar. This project turns that comparison into a drink guide, a campaign and a proposed headline test. The Power BI and browser dashboards explore 33 U.S. drinks and three fiscal years of public results.
+**How to explore** · Each project includes a short case study here on GitHub. To use the interactive tools, download an HTML file and open it in a browser. The core tools work offline. External references and linked media require an internet connection.
 
-[Case study](starbucks/Starbucks-Casebook.pdf) · [Campaign video](starbucks/Creative/Iced-Coffee-Edit.mp4?raw=true) · [Power BI files](starbucks/PowerBI/)
+## Did the email change buying behaviour?
 
-[![Starbucks menu dashboard](starbucks/Preview.png)](starbucks/)
+In a published, randomised retail experiment, **1.25%** of customers assigned to the men’s collection email bought something, compared with **0.57%** of those assigned to no email. The report estimates how much of the difference could translate into contribution after costs.
 
-## [New Address, Old Pension](pension-campaign/)
+[Read the analysis](email-lift/) · [Download report](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/email-lift/Email-Lift.html) · [Inspect Python](email-lift/analyse.py)
 
-A reader has moved abroad and lost their pension paperwork. A LinkedIn carousel and an email show them how to start with a former employer’s name.
+[![Purchase rate and estimated incremental spending in the Hillstrom email test](email-lift/Overview.svg)](email-lift/)
 
-[Campaign plan](pension-campaign/Campaign-Plan.pdf) · [LinkedIn carousel](pension-campaign/LinkedIn-Carousel.pdf) · [Reader checklist](pension-campaign/Checklist.pdf)
+## Marketing performance dashboard
 
-## [Wise digital marketing audit](wise-audit/)
+Which channel acquired customers at a lower cost? Explore 15 campaigns, compare 2024 with 2023 and test what a different ₹1 lakh allocation might imply.
 
-A first-time sender has a UPI ID. How easily can they find out whether they also need bank details? The audit compares two transfer pages and proposes a small change near the calculator.
+[Case study](marketing-analytics/Marketing-Case-Study.pdf) · [Download dashboard](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/marketing-analytics/Marketing-Analytics.html) · [Power BI and source files](marketing-analytics/)
 
-[Read the audit](wise-audit/Wise-Audit.pdf) · [See the proposed test](wise-audit/#proposed-experiment)
+[![Google and Facebook cost per customer](marketing-analytics/Overview.svg)](marketing-analytics/)
 
-## [Marketing performance dashboard](marketing-analytics/)
+## Starbucks | The iced coffee edit
 
-Google Ads had a higher cost per click than Facebook Ads but a **24.3% lower cost per customer** in this sample. Explore the comparison across six channels and 15 campaigns.
+Two iced coffees have about the same caffeine and a 23 g difference in total sugar. This project turns that observation into a customer guide, a short video, a campaign and a proposed headline test.
 
-[View the case study](marketing-analytics/Marketing-Case-Study.pdf) · [Open the dashboard project](marketing-analytics/)
+[Read the project](starbucks/) · [Download dashboard](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/starbucks/Dashboard.html) · [Casebook](starbucks/Starbucks-Casebook.pdf) · [Campaign video](starbucks/Creative/Iced-Coffee-Edit.mp4?raw=true) · [Power BI](starbucks/PowerBI/)
 
-[![Campaign overview with revenue, ad spend and customer acquisition](marketing-analytics/Preview.png)](marketing-analytics/)
+[![A comparison of the total sugar in three iced coffees](starbucks/Overview.svg)](starbucks/)
 
-*Independent, AI-assisted practice projects. Starbucks financial and menu data come from public sources. The campaigns are proposals, the audit proposes an untested change, and the dashboard uses public sample data. Sources and credits are included with each project.*
+## Wise digital marketing audit
+
+Could a first-time sender find the right recipient details before starting a transfer? The audit proposes an FAQ shortcut and a way to test whether it helps people complete the next step.
+
+[Audit](wise-audit/Wise-Audit.pdf) · [Experiment](wise-audit/#proposed-experiment) · [Download query analysis tool](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/wise-audit/Search.html)
+
+## New Address, Old Pension
+
+Someone has moved abroad and lost their paperwork. A LinkedIn carousel, two email subject lines and a printable landing page help them start with a former employer’s name.
+
+[Campaign plan](pension-campaign/Campaign-Plan.pdf) · [Carousel](pension-campaign/LinkedIn-Carousel.pdf) · [Pilot brief](pension-campaign/Pilot.md) · [Download checklist](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/pension-campaign/Checklist.html)
+
+## More analytical work
+
+- [Olist · Delivery and customer ratings](https://github.com/Saimun-Rahman-Sunny/Olist-Marketplace-Intelligence-Platform) uses SQL and Python to study customer experience after checkout.
+- [Lavika Trends · Sales and fulfilment](https://github.com/Saimun-Rahman-Sunny/Lavika-Trends-Sales-Analysis) separates delivered order value from cancellations, returns and open orders.
+
+[Research and design decisions](Research.md) · [Reproducibility checks](Checks.md)
+
+Independent, AI-assisted portfolio. The email project reanalyses an existing experiment. The marketing dashboard uses public sample data. Starbucks and pension campaigns are proposals. The Wise analysis is an independent audit with synthetic search examples. None of these projects represents a commissioned campaign or client result.

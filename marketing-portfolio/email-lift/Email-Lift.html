@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Email lift · Saimun Rahman Sunny</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#202333;--violet:#5841c5;--grey:#596276;--rule:#dadee7;--paper:#f5f6fa;--sea:#047864}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{width:min(1160px,93%);margin:auto}
+header{background:white;border-bottom:1px solid var(--rule)}
+header>div,.row,.options,.hero,.key{display:flex;align-items:center;gap:14px;justify-content:space-between}
+header>div{min-height:65px}.brand{display:flex;align-items:center;gap:10px;letter-spacing:-.6px;font-size:20px;font-weight:750}
+svg{display:block}header span,.kicker{font-size:12px;font-weight:650;letter-spacing:.08em;text-transform:uppercase}
+header span{color:var(--grey)}.kicker{color:var(--violet)}
+h1,h2,p{margin:0}h1{letter-spacing:-.044em;font-size:clamp(28px,3.1vw,43px);line-height:1.18;margin:6px 0}
+h2{font-size:18px;letter-spacing:-.4px}.sub,small,footer{color:var(--grey);font-size:13px}.hero{padding:28px 0 24px}
+button,select,input{font:inherit;border:1px solid #cdd1dc;border-radius:8px;background:white;padding:10px 12px;color:inherit;cursor:pointer;min-height:40px}
+button,select{font-weight:600;font-size:13px}button:hover,select:hover{border-color:var(--violet)}
+:focus-visible{outline:3px solid #9476ff;outline-offset:2px}
+select{min-width:155px;margin-top:5px}.options{align-items:end;font-size:13px}
+.panel,.metric{background:white;border:1px solid var(--rule);border-radius:15px;padding:21px 23px;min-width:0}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.metric{text-align:left;position:relative;font-weight:500;color:var(--grey);padding:16px 21px}
+.metric b{display:block;color:var(--ink);font-size:31px;font-weight:650;letter-spacing:-1px;line-height:1.45}
+.metric[aria-pressed=true]{border-color:var(--violet);box-shadow:inset 0 0 0 1px var(--violet);background:#f3f0ff}
+.metric[aria-pressed=true] b,.metric[aria-pressed=true] span{color:var(--violet)}
+.metric span{font-weight:700}.metric:after{content:'';position:absolute;top:19px;right:19px;width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 1px #9ca3b4}
+.metric[aria-pressed=true]:after{background:var(--violet);border:2px solid white;box-shadow:0 0 0 1px var(--violet)}
+.grid{display:grid;grid-template-columns:1.65fr 1fr;gap:16px}
+.chips{display:flex;gap:3px;border-radius:10px;background:#e9ebf3;padding:4px}
+.chips button{background:none;border:none;min-height:34px;padding:7px 13px;color:#4f586a}
+.chips [aria-pressed=true]{background:white;box-shadow:0 1px 4px #1613331c;color:var(--violet)}
+.mark{display:inline-block;width:10px;height:10px;border-radius:40%;background:var(--c);margin-right:7px}
+.bars{margin:18px 0 21px}.bars .row{font-size:14px;font-weight:550;margin-top:15px}.track{margin:7px 0;background:#eff1f6;height:12px;border-radius:3px;overflow:hidden}
+.track>div{background:var(--c);height:100%;border-radius:3px}
+.readout{padding-top:14px;border-top:1px solid var(--rule);font-size:14px}
+.econ{background:#222338;border:1px solid #222338;color:white}
+.econ .sub,.econ small{color:#d5d7e7}.econ .kicker{color:#bcf1d7}
+.econ b{font-size:33px;letter-spacing:-.03em;display:block;color:#b2f2db;margin:2px 0 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 10px}
+.pair label{font-size:12px;display:block;color:#e3e4f3}.pair input{padding:7px 10px;background:#ffffff10;border:1px solid #717389;width:100%;color:white;font-size:16px;margin-top:6px}
+.econ p{font-size:13px}.econ hr{border:none;border-top:1px solid #474b64;margin:17px 0 13px}
+.table{margin-top:16px}.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-size:14px}
+td,th{padding:12px 10px;border-bottom:1px solid #e7e9ee}th:first-child,td:first-child{text-align:left;padding-left:0}th{color:var(--grey);font-size:12px}
+tr:last-child td{border:none}summary{cursor:pointer;font-weight:650}details{margin:18px 0}details p{margin-top:10px}
+footer{padding:7px 0 28px}a{color:var(--violet)}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.hero{align-items:start;flex-direction:column}.options{width:100%}.metric small{font-size:12px}.metric{padding:14px}.metric b{font-size:24px}.metric:after{display:none}}
+@media(max-width:620px){header span{display:none}.hero{padding:19px 0}.metrics{grid-template-columns:1fr;gap:6px}.metric{display:grid;align-items:center;grid-template-columns:1fr auto;padding:10px 14px}.metric b{font-size:22px;grid-area:1/2/3/3}.metric small{grid-column:1}.panel{padding:17px}.row{gap:6px}.key{flex-wrap:wrap;gap:7px}.chips{width:100%}.chips button{flex:1;padding:7px 4px}.options{flex-wrap:wrap}.options label{flex:1}select{min-width:124px;width:100%}.options button{padding:11px 7px}.sub{font-size:12px}.mobile{display:none}.table h2{font-size:16px}}
+@media print{body{background:white}.grid{grid-template-columns:1.55fr 1fr}.panel{break-inside:avoid}.options button,.table button{display:none}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div><div class="brand">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#5841c5"/><path d="M6 23l8-8 4 4 8-10m-8 0h8v8" stroke="#fff" stroke-width="2.4" fill="none"/></svg>
+Email lift</div><span>Experiment review &nbsp; / &nbsp; Retail</span><button onclick="window.print()">Print report</button></div></header>
+<main>
+<div class="hero"><div><div class="kicker">MineThatData &nbsp; / &nbsp; 2008 field experiment</div>
+<h1>Did the email change buying behaviour?</h1>
+<p class="sub" id="scope"></p></div>
+<div class="options"><label>Prior purchase channel<br><select id="group">
+<option value="All">All channels</option><option>Web</option><option>Phone</option><option>Multichannel</option></select></label>
+<button id="reset">Reset</button></div></div>
+<div class="key"><div class="chips" aria-label="Email creative" role="group">
+<button data-arm="1">Men’s collection</button><button data-arm="2">Women’s collection</button></div><span class="sub">Select a metric to compare all three groups</span></div>
+<div class="metrics" id="metrics"></div>
+<div class="grid">
+<section class="panel"><h2 id="chart"></h2><p class="sub">All assigned customers, including those who never visited</p>
+<div class="bars" id="bars"></div><div class="readout" id="readout" aria-live="polite"></div></section>
+<section class="panel econ"><div class="kicker">Scenario &nbsp; / &nbsp; 10,000 sends</div>
+<h2>Would a repeat send pay off?</h2>
+<div class="pair"><label>Gross margin (%)<input type="number" min="0" max="100" id="margin" value="40"></label>
+<label>Cost per send ($)<input type="number" min="0" max="100" step="0.01" id="cost" value="0.05"></label></div>
+<div id="scenario" aria-live="polite"></div>
+<hr><p class="sub">Assumes the same incremental spend in a new audience. Excludes fixed costs. Inputs are illustrative.</p>
+</section>
+</div>
+<section class="panel table"><div class="row"><h2>Assignment and outcomes</h2><button id="export">Export CSV</button></div>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Creative</th><th>Assigned</th><th>Visitors</th><th>Buyers</th><th>Spend</th><th>Buy rate</th><th>Spend / person</th></tr></thead><tbody></tbody></table></div></section>
+<details class="panel"><summary>How to interpret the experiment</summary>
+<p>Kevin Hillstrom randomly assigned 64,000 prior customers to one of two merchandise emails or a holdout. The labels describe the creative, not the customer's gender. Visits, purchases and total spend were measured for two weeks.</p>
+<p>Each comparison subtracts the no-email mean from the selected arm. The intervals use independent sample variances and a normal approximation. Low counts and skewed spend make smaller groups less precise. Intervals are pointwise and unadjusted for multiple comparisons. The channel cuts are exploratory.</p>
+<p>Scenario contribution = (spend lift × gross margin − cost per send) × 10,000. Validate on a fresh randomised holdout before committing a budget. No campaign was run by the portfolio author.</p></details>
+<footer>Saimun Rahman Sunny &nbsp;·&nbsp; Independent reanalysis &nbsp;·&nbsp; <a href="https://blog.minethatdata.com/2008/03/">Original challenge</a></footer>
+</main>
+<script>
+const results = {"All":[{"arm":"No E-Mail","n":21306,"visits":2262,"orders":122,"dollars":13908.33,"visit":{"value":0.10616727682343002},"conversion":{"value":0.005726086548390125},"spend":{"value":0.6527893551112363}},{"arm":"Mens E-Mail","n":21307,"visits":3894,"orders":267,"dollars":30311.69,"visit":{"value":0.18275684047496127,"delta":0.07658956365153125,"low":0.0699533454848507,"high":0.08322578181821179},"conversion":{"value":0.01253109306800582,"delta":0.006805006519615695,"low":0.0050001290252318364,"high":0.008609884013999553},"spend":{"value":1.4226165110057727,"delta":0.7698271558945364,"low":0.4851491289287912,"high":1.0545051828602816}},{"arm":"Womens E-Mail","n":21387,"visits":3238,"orders":189,"dollars":23038.11,"visit":{"value":0.151400383410483,"delta":0.045233106587052985,"low":0.038893677363475467,"high":0.0515725358106305},"conversion":{"value":0.008837144059475383,"delta":0.003111057511085258,"low":0.0014986400681706031,"high":0.004723474953999912},"spend":{"value":1.0772015710478329,"delta":0.4244122159365966,"low":0.168964507217235,"high":0.6798599246559582}}],"Web":[{"arm":"No E-Mail","n":9373,"visits":1114,"orders":54,"dollars":6292.9,"visit":{"value":0.11885202176464313},"conversion":{"value":0.005761229062199936},"spend":{"value":0.6713858956577403}},{"arm":"Mens E-Mail","n":9490,"visits":1845,"orders":123,"dollars":14442.21,"visit":{"value":0.19441517386722867,"delta":0.07556315210258555,"low":0.06525150981750522,"high":0.08587479438766588},"conversion":{"value":0.012961011591148578,"delta":0.007199782528948642,"low":0.0044562660148599765,"high":0.009943299043037307},"spend":{"value":1.5218345626975764,"delta":0.8504486670398361,"low":0.3971904165927117,"high":1.3037069174869607}},{"arm":"Womens E-Mail","n":9354,"visits":1539,"orders":86,"dollars":10174.37,"visit":{"value":0.16452854393842206,"delta":0.04567652217377893,"low":0.035707423243747774,"high":0.05564562110381009},"conversion":{"value":0.009193927731451786,"delta":0.0034326986692518498,"low":0.0009650572757516009,"high":0.005900340062752099},"spend":{"value":1.0877025871285013,"delta":0.416316691470761,"low":0.024561175543139357,"high":0.8080722073983826}}],"Phone":[{"arm":"No E-Mail","n":9327,"visits":813,"orders":50,"dollars":6010.81,"visit":{"value":0.0871662914120296},"conversion":{"value":0.005360780529645117},"spend":{"value":0.6444526643079233}},{"arm":"Mens E-Mail","n":9240,"visits":1504,"orders":100,"dollars":11166.79,"visit":{"value":0.16277056277056276,"delta":0.07560427135853316,"low":0.06614716665896446,"high":0.08506137605810186},"conversion":{"value":0.010822510822510822,"delta":0.005461730292865705,"low":0.0028834602466785092,"high":0.008040000339052902},"spend":{"value":1.2085270562770563,"delta":0.564074391969133,"low":0.16116069666443078,"high":0.9669880872738352}},{"arm":"Womens E-Mail","n":9454,"visits":1246,"orders":67,"dollars":8290.46,"visit":{"value":0.13179606515760525,"delta":0.044629773745575654,"low":0.03572614341362075,"high":0.05353340407753056},"conversion":{"value":0.00708694732388407,"delta":0.0017261667942389536,"low":-0.0005223569053696303,"high":0.003974690493847537},"spend":{"value":0.8769261688174318,"delta":0.23247350450950854,"low":-0.119199963397499,"high":0.584146972416516}}],"Multichannel":[{"arm":"No E-Mail","n":2606,"visits":335,"orders":18,"dollars":1604.62,"visit":{"value":0.12854950115118957},"conversion":{"value":0.006907137375287797},"spend":{"value":0.6157405986185726}},{"arm":"Mens E-Mail","n":2577,"visits":545,"orders":44,"dollars":4702.69,"visit":{"value":0.21148622429181219,"delta":0.08293672314062261,"low":0.06259274969982861,"high":0.10328069658141661},"conversion":{"value":0.017074117190531625,"delta":0.010166979815243827,"low":0.004238887603807284,"high":0.016095072026680368},"spend":{"value":1.8248700038804813,"delta":1.2091294052619088,"low":0.39106720944847384,"high":2.027191601075344}},{"arm":"Womens E-Mail","n":2579,"visits":453,"orders":36,"dollars":4573.28,"visit":{"value":0.17564947654129506,"delta":0.04709997539010549,"low":0.027581847116136673,"high":0.06661810366407431},"conversion":{"value":0.013958898797983715,"delta":0.0070517614226959175,"low":0.0015177798934109558,"high":0.01258574295198088},"spend":{"value":1.7732764637456377,"delta":1.1575358651270653,"low":0.25888191653561987,"high":2.0561898137185106}}]}; // end results
+const $ = s => document.querySelector(s);
+const names = ['No email', 'Men’s collection', 'Women’s collection'];
+const colors = ['#919aad', '#614bd1', '#11816e'];
+const metrics = {conversion:'Purchase rate', visit:'Visit rate', spend:'Spend per customer'};
+const money = n => n.toLocaleString('en-US',{style:'currency',currency:'USD'});
+const count = n => n.toLocaleString('en-US');
+const display = (x, key) => key==='spend' ? money(x) : (x*100).toFixed(2)+'%';
+const diff = (x, key) => (x>0?'+':'') + (key==='spend' ? money(x) : (x*100).toFixed(2)+' pp');
+let arm=1, metric='conversion';
+const cells = () => results[$('#group').value];
+
+function scenario(){
+  const cost=$('#cost'), margin=$('#margin'), out=$('#scenario');
+  if([cost,margin].some(i=>!i.value || !i.validity.valid)){
+    out.textContent='Check both inputs. Enter a margin from 0 to 100 and a valid cost.';
+    return;
+  }
+  const effect = cells()[arm].spend, m=margin.valueAsNumber/100;
+  const net = v => money(10000*(v*m-cost.valueAsNumber));
+  out.innerHTML='<small>'+names[arm]+' · estimated contribution</small><b>'+net(effect.delta)+'</b><p>95% range from spend lift &nbsp; '+net(effect.low)+' to '+net(effect.high)+'</p>';
+}
+function render(){
+  const data=cells(), total=data.reduce((n,d)=>n+d.n,0);
+  $('#scope').textContent=count(total)+' customers · 14 days · '+($('#group').value==='All'?'Randomised assignment':'Exploratory subgroup')+' · USD';
+  document.querySelectorAll('[data-arm]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.arm)===arm));
+  $('#metrics').innerHTML=Object.entries(metrics).map(([k,name])=>{
+    const m=data[arm][k];
+    return '<button class="metric" data-metric="'+k+'" aria-pressed="'+(metric===k)+'"><span>'+name+'</span><b>'+diff(m.delta,k)+'</b><small>'+display(m.value,k)+' vs '+display(data[0][k].value,k)+' holdout</small></button>';
+  }).join('');
+  $('#chart').textContent=metrics[metric]+' by group';
+  const max=Math.max(...data.map(r=>r[metric].value));
+  $('#bars').innerHTML=[1,2,0].map(i=>{
+    const val=data[i][metric].value;
+    return '<div class="row"><span>'+names[i]+'</span><span>'+display(val,metric)+'</span></div><div class="track"><div style="--c:'+colors[i]+';width:'+100*val/max+'%"></div></div>';
+  }).join('');
+  const d=data[arm][metric];
+  const signal=d.low>0?'The interval is above zero.':d.high<0?'The interval is below zero.':'The interval includes zero. The direction is uncertain.';
+  $('#readout').innerHTML='<b>'+names[arm]+' vs no email</b><p>95% interval &nbsp; '+diff(d.low,metric)+' to '+diff(d.high,metric)+'. '+signal+'</p><small>'+(metric==='spend'?'Dollars per assigned customer.':'pp = percentage points.')+' Intervals are approximate.</small>';
+  $('tbody').innerHTML=data.map((g,i)=>'<tr><td><i class="mark" style="--c:'+colors[i]+'"></i>'+names[i]+'</td>'+[count(g.n),count(g.visits),count(g.orders),money(g.dollars),display(g.conversion.value,'conversion'),money(g.spend.value)].map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('');
+  scenario();
+}
+document.querySelectorAll('[data-arm]').forEach(b=>b.onclick=()=>{arm=+b.dataset.arm;render()});
+$('#metrics').onclick=e=>{
+  const b=e.target.closest('button');
+  if(b){metric=b.dataset.metric;render();$('[data-metric="'+metric+'"]').focus({preventScroll:true})}
+};
+$('#group').onchange=render;
+$('#cost').oninput=$('#margin').oninput=scenario;
+$('#reset').onclick=()=>{arm=1;metric='conversion';$('#group').value='All';$('#cost').value='0.05';$('#margin').value='40';render()};
+$('#export').onclick=()=>{
+  const lines=['prior_channel,arm,assigned,visits,buyers,spend_usd,metric,value,lift,ci_low,ci_high'];
+  for(const g of cells()){
+    for(const k of Object.keys(metrics)){
+      const m=g[k];
+      lines.push([$('#group').value,g.arm,g.n,g.visits,g.orders,g.dollars,k,m.value,m.delta,m.low,m.high].join(','));
+    }
+  }
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/csv'}));
+  a.download='email-'+$('#group').value+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+render();
+</script>
+</body>
+</html>

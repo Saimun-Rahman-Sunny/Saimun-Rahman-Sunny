@@ -23,6 +23,11 @@
 @media(max-width:530px){.hero{width:98px;right:-5px;top:1px}.brand svg{height:49px}.brand{gap:8px}.brand h1{font-size:clamp(1.28rem,5.94vw,1.83rem)}.brand p{font-size:clamp(.72rem,2.95vw,.85rem)}.brand p:after{height:3px}.top.menu{gap:22px;padding-top:20px}.card{padding:12px 9px;gap:8px}.card .lab{font-size:.78rem}.card i{width:33px;height:33px}.card svg{width:20px}.card .unit{font-size:.74rem}.top.menu .controls{gap:8px}.sub h2{font-size:1rem}.top.menu select{font-size:.83rem}.controls .reset{font-size:.8rem}nav button{font-size:.82rem}.control{font-size:.86rem}.panel{padding:13px}.bar{font-size:.8rem}.seg button{padding:9px 13px}.top.menu .controls span{font-size:.8rem}.datafilter select{width:100%}.kpis.big .card i{display:none}.kpis.big .card strong{font-size:1.35rem}}
 @media(max-width:371px){.card i{display:none}.range .row{flex-wrap:wrap;gap:0}.hero{width:79px}.top.menu .controls span{font-size:.76rem}.markets li{font-size:.75rem}.markets{grid-template-columns:.9fr 1.2fr}.markets i{width:7px;height:7px}nav button{font-size:.76rem}.sub select{font-size:.78rem}.top.menu .controls{gap:6px}.top.menu select{font-size:.76rem}.brand p{font-size:.67rem}.top.menu{gap:17px}.brand svg{height:42px}.pick strong{font-size:1.2rem}.pick small{font-size:.73rem}}
 @media print{nav,.controls,.reset,.actions,button{display:none!important}.panel,.card{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.shell{padding:0}body{zoom:.77}@page{size:A4 landscape;margin:6mm}}
+.duel{display:grid;gap:8px;margin-top:12px}.duel label{display:grid;grid-template-columns:14px minmax(0,1fr);gap:8px;align-items:center}
+.duel select{width:100%;min-width:0;max-width:100%;font-size:13px;padding:6px}
+.compareline{display:grid;grid-template-columns:1.2fr .6fr .6fr 1.1fr;gap:5px;align-items:center;padding:4px 0;font-size:13px;border-bottom:1px solid #e0e9e0;text-align:right}
+.compareline span:first-child{text-align:left}.compareline b{color:#07613d}#interval{margin:10px 0}
+@media(max-width:480px){.compareline{font-size:12px}.duel select{font-size:16px}.sub:has(#primary){flex-wrap:wrap}}
 </style></head><body>
 <div class="shell">
 <nav aria-label="Case study"><div class="group"></div><div class="stamp">Saimun Rahman Sunny &nbsp; / &nbsp; Independent study</div></nav>
@@ -54,17 +59,17 @@ function drawMenu(){
 function updateMenu(){
  let a=flt();$('#pv').textContent=minP+' g';let wrapEl=$('#summary');
  if(!a.length){wrapEl.innerHTML=blank;return}
- let g=uniq(a.map(d=>d.cat)).map(c=>{let z=a.filter(x=>x.cat===c);return {name:c,cal:avg(z,'kcal'),caf:avg(z,'caff'),n:z.length}});
+ let g=uniq(a.map(d=>d.cat)).map(c=>{let z=a.filter(x=>x.cat===c);return {name:c,cal:avg(z,'kcal'),sugar:avg(z,'sugar'),caf:avg(z,'caff'),n:z.length}});
  let pic=picks.filter(([id])=>a.some(d=>d.id===id));
  let bottom=pic.length?wrap('Caffeine in selected drinks','<div class="picks">'+pic.map(([id,name,i])=>'<button class="pick" data-drink="'+id+'" title="'+byid(id).name+'">'+picture(i)+'<small>'+name+'</small><strong>'+byid(id).caff+' <small>mg</small></strong></button>').join('')+'</div>','<button class="link" data-go="data">See '+a.length+' drinks</button>'):wrap('Highest caffeine in this selection',bars([...a].sort((x,y)=>y.caff-x.caff).slice(0,5).map(z=>[z.name,z.caff]),' mg',false),'<button class="link" data-go="data">Drink list</button>');
  let stats=cards([['Total drinks',a.length],['Avg. sugar',nf(avg(a,'sugar'),2),'g'],['Avg. calories',nf(avg(a,'kcal'),2),'kcal'],['Avg. caffeine',nf(avg(a,'caff'),1),'mg']]);
- let lead='<select aria-label="Choose chart" id="primary">'+opts([['cal','Avg. calories'],['trend','Sales trend']],primary)+'</select>';
- let top=wrap(primary==='cal'?'Calories by category':'Net revenue · $B','<div class="chart" id="plot1"></div>',lead);
- let market=wrap('Global coffeehouses',donut()+'<div class="row small"><span>FY26 &nbsp;·&nbsp; 41,607 total</span><button class="link" data-go="sales">See sales</button></div>');
+ let lead='<select aria-label="Choose chart" id="primary">'+opts([['cal','Avg. calories'],['sugar','Avg. sugar']],primary)+'</select>';
+ let top=wrap(primary==='cal'?'Calories by category':'Sugar by category','<div class="chart" id="plot1"></div>',lead);
+ let comparison=recipePanel(a);
  let mix=wrap('Drinks by category','<div class="chart" id="plot2"></div>');
- wrapEl.innerHTML=stats+'<div class="grid"><div class="trip">'+top+market+mix+'</div><div class="bottom">'+wrap('Avg. caffeine by category',bars(g.sort((a,b)=>b.caf-a.caf).map(d=>[d.name,d.caf]),' mg',true))+bottom+'</div></div><div class="note"><span class="small">Standard recipes · Each drink counts once. Filters apply to drinks only. Caffeine is approximate.</span><button class="link" data-go="compare">Compare three iced coffees</button></div>';
- let cats=[...g].sort((x,y)=>y.cal-x.cal);
- if(primary==='cal')plot('plot1',cats.map(x=>[x.name,x.cal]),'line','kcal');else plot('plot1',quarterPoints(),'line','$B');
+ wrapEl.innerHTML=stats+'<div class="grid"><div class="trip">'+top+comparison+mix+'</div><div class="bottom">'+wrap('Avg. caffeine by category',bars(g.sort((a,b)=>b.caf-a.caf).map(d=>[d.name,d.caf]),' mg',true))+bottom+'</div></div><div class="note"><span class="small">Standard recipes · Each drink counts once. Filters apply to drinks only. Caffeine is approximate.</span><button class="link" data-go="compare">Compare three iced coffees</button></div>';
+ const cats=[...g].sort((x,y)=>y[primary]-x[primary]);
+ plot('plot1',cats.map(x=>[x.name,x[primary]]),'bar',primary==='cal'?'kcal':'g');
  plot('plot2',[...g].sort((a,b)=>b.n-a.n).map(x=>[x.name,x.n]),'bar','drinks')
 }
 function bars(rows,unit='',dec=true){let max=Math.max(...rows.map(x=>x[1]),1);return '<div class="barrows">'+rows.map(([t,n])=>'<div class="bar"><span>'+t+'</span><div class="track"><em style="width:'+100*n/max+'%"></em></div><b>'+nf(n,dec?1:0)+unit+'</b></div>').join('')+'</div>'}
@@ -82,7 +87,7 @@ function plot(id,pts,type,unit){
  if(sales){let mid=(X+R)/2;svg+='<line x1="'+mid+'" x2="'+mid+'" y1="'+L+'" y2="'+(Y+18)+'" stroke="#b9cabc" stroke-dasharray="3 4"/>';['FY25','FY26'].forEach((k,i)=>svg+='<text font-size="12" text-anchor="middle" x="'+(X+dx*(2+4*i))+'" y="'+(Y+36)+'">'+k+'</text>')}
  if(line)svg+='<polyline points="'+pts.map(([n,v],i)=>xpos(i)+','+ypos(v)).join(' ')+'" stroke="#006847" stroke-width="2.8" fill="none" stroke-linejoin="round"/>';
  const short={'Hot espresso':'Hot esp.','Iced espresso':'Iced esp.','Brewed coffee':'Brewed','Frappuccino':'Blended','Refreshers':'Refresh.','Other hot':'Other hot'};
- pts.forEach(([n,v],i)=>{let x=xpos(i),y=ypos(v),bw=Math.min(dx*.65,48),s=sales?n.slice(0,2):short[n]||n,label=n+' · '+(sales?'$'+nf(v,4)+'B':nf(v,line?1:0)+' '+unit);
+ pts.forEach(([n,v],i)=>{let x=xpos(i),y=ypos(v),bw=Math.min(dx*.65,48),s=sales?n.slice(0,2):short[n]||n,label=n+' · '+(sales?'$'+nf(v,4)+'B':nf(v,unit==='drinks'?0:1)+' '+unit);
  let xd=dx<66&&!sales,tx=xd?x+8:x,ty=Y+18;
  svg+='<g tabindex="0" aria-label="'+label+'"><rect class="hit" width="'+dx+'" x="'+(x-dx/2)+'" y="0" height="'+Y+'" fill="transparent"/>';
  svg+=line?'<circle cx="'+x+'" cy="'+y+'" r="4" fill="#00754a" stroke="#fffef8" stroke-width="1.5"/>':'<rect x="'+(x-bw/2)+'" y="'+y+'" width="'+bw+'" height="'+(Y-y)+'" rx="2" fill="#08744c"/>';
@@ -112,17 +117,72 @@ function compare(){
  let d=byid(id);return '<section class="panel compare"><div class="eyebrow">'+tag+'</div>'+picture(i)+'<h3>'+name+'</h3><p>'+desc+'</p>'+[['Calories',d.kcal+' kcal'],['Total sugar',d.sugar+' g'],['Protein',d.protein+' g'],['Caffeine','≈ '+d.caff+' mg']].map(([n,v])=>'<div class="score"><span>'+n+'</span><b>'+v+'</b></div>').join('')+'<a class="btn" target="_blank" rel="noopener noreferrer" href="'+d.source+'">See '+name+' nutrition</a></section>'}).join('')+'</div><div class="panel shade copy"><h2>Same caffeine. Different recipes.</h2><p>The Iced Caffè Latte and Iced Caramel Macchiato both list about 150 mg of caffeine. The latte has 11 g of total sugar and the macchiato has 34 g. That’s a 23 g difference for the same cup size.</p></div><p class="small">Caffeine is approximate. Total sugar includes naturally occurring sugars. Changes to milk, syrup, shots or size can change the values. Follow the links for current ingredients and details.</p><div class="actions"><button class="link" data-go="campaign">See the campaign brief</button><button class="link" data-clear="data">Browse all 33 drinks</button></div></div>'
 }
 function campaign(){
- $('main').innerHTML=head('The iced coffee edit','U.S. digital marketing proposal · Independent concept · No live campaign results')+'<div class="grid"><section class="panel shade story"><div class="copy"><div class="eyebrow">Creative concept</div><h2>Dark, milky or caramel?</h2><p>Give people three ways into the iced coffee menu. Start with flavour, then show the numbers side by side.</p><div class="actions"><button class="btn" data-go="compare">Try the drink guide</button><a class="link" href="Starbucks-Leaflet.pdf" target="_blank">View leaflet</a></div></div><div class="row">'+picture(1)+picture(2)+picture(3)+'</div></section>'+
+ $('main').innerHTML=head('The iced coffee edit','U.S. digital marketing proposal · Independent concept · No live campaign results')+'<div class="grid"><section class="panel shade story"><div class="copy"><div class="eyebrow">Creative concept</div><h2>Dark, milky or caramel?</h2><p>Give people three ways into the iced coffee menu. Start with flavour, then show the numbers side by side.</p><div class="actions"><button class="btn" data-go="compare">Try the drink guide</button><a class="link" href="https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/blob/main/marketing-portfolio/starbucks/Starbucks-Leaflet.pdf" target="_blank">View leaflet</a></div></div><div class="row">'+picture(1)+picture(2)+picture(3)+'</div></section>'+
  '<div class="two"><section class="panel copy"><h2>Who this is for</h2><p>U.S. college students aged 18+ and early-career adults trying a different iced drink. The idea to test is that a flavour cue helps people choose more easily than a list of product names.</p><p>Starbucks reported 36 million U.S. Rewards members active over 90 days in November 2026. That gives a reason to consider owned channels. It tells us nothing about the size of this particular audience.</p></section>'+
  '<section class="panel copy"><h2>What to test</h2><p>Randomly show one of two headlines to each eligible visitor. Keep the photos, drink order and buttons identical.</p><p><b>A</b> &nbsp; Compare three Starbucks iced coffees.</p><p><b>B</b> &nbsp; Dark, milky or caramel?</p><p class="small">Measure the share of visitors who open an official drink page. Purchases require separate order data. In Compare, switch between previews A and B. This demo does not assign visitors or track clicks.</p></section></div>'+
  wrap('Two-week pilot',table(['Timing','Channel','Action','Signal'],[['Days 1–2','Web','Check links, tracking and mobile layout','Clean test events'],['Days 3–5','Instagram','Publish the three-drink carousel','Guide visits'],['Days 6–8','Email','Send the comparison to opted-in readers','Unique clicks'],['Days 9–12','Search','Test the latte comparison query','Relevant search terms'],['Days 13–14','Review','Compare variants and check sample size','Product click rate']]))+
- '<section class="panel copy"><h2>Test worksheet</h2><p>Enter real counts if you run a test. Each visitor belongs to one variant. Count a person who clicks several drinks only once. Inputs stay in this tab until you clear it or reload.</p><div class="two" id="tests">'+['A','B'].map(k=>'<div><h3>Headline '+k+'</h3><div class="pair"><label>Unique visitors<input type="number" min="0" step="1" inputmode="numeric" id="v'+k+'"></label><label>Unique clickers<input type="number" min="0" step="1" inputmode="numeric" id="c'+k+'"></label></div></div>').join('')+'</div><div class="result" id="results" aria-live="polite"></div><button id="clean" class="link">Clear counts</button></section>'+
+ '<section class="panel copy"><h2>Test worksheet</h2><p>Enter real counts if you run a test. Each visitor belongs to one variant. Count a person who clicks several drinks only once. Inputs stay in this tab until you clear it or reload.</p><div class="two" id="tests">'+['A','B'].map(k=>'<div><h3>Headline '+k+'</h3><div class="pair"><label>Unique visitors<input type="number" min="0" step="1" inputmode="numeric" id="v'+k+'"></label><label>Unique clickers<input type="number" min="0" step="1" inputmode="numeric" id="c'+k+'"></label></div></div>').join('')+'</div><div class="result" id="results" aria-live="polite"></div><p id="interval" class="small" aria-live="polite"></p><button id="clean" class="link">Clear counts</button></section>'+
  '<details class="panel copy"><summary>Search, email and measurement plan</summary><h3>Search idea</h3><p>“Iced latte vs iced caramel macchiato” suggests someone choosing between two drinks. Use the question as a page heading. Search volume is unverified.</p><h3>Email subject</h3><p>Two iced coffees. The same caffeine?</p><p>One has a caramel finish. The other lets the espresso and milk do the talking. Compare their standard Grande recipes, then pick your next order.</p><h3>Tracking</h3><p>Tag proposed social, email and search links with the campaign name <b>iced_coffee_edit</b>. Record <b>guide_view</b> once on page load and <b>drink_click</b> with drink ID and variant on the official link. This demo sends no events. The leaflet QR opens the public menu directly.</p></details>'+
- '<div class="actions"><a href="Starbucks-Casebook.pdf" class="link" target="_blank">Full campaign casebook</a><a href="Starbucks-Carousel.pdf" target="_blank" class="link">Social carousel</a><a href="Creative/Iced-Coffee-Edit.mp4" class="link" target="_blank">18-second video</a><a href="Email.html" class="link" target="_blank">Email preview</a><button data-go="sources" class="link">Sources</button></div></div>';
+ '<div class="actions"><a href="https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/blob/main/marketing-portfolio/starbucks/Starbucks-Casebook.pdf" class="link" target="_blank">Full campaign casebook</a><a href="https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/blob/main/marketing-portfolio/starbucks/Starbucks-Carousel.pdf" target="_blank" class="link">Social carousel</a><a href="https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/blob/main/marketing-portfolio/starbucks/Creative/Iced-Coffee-Edit.mp4" class="link" target="_blank">18-second video</a><a href="https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/starbucks/Email.html" class="link" target="_blank">Email preview</a><button data-go="sources" class="link">Sources</button></div></div>';
  for(let [id,value] of Object.entries(inputs))$('#'+id).value=value;calc()
 }
 let inputs={};
-function calc(){let rates=[],html='';for(let k of ['A','B']){let [a,b]=['v'+k,'c'+k].map(id=>{let v=$('#'+id).value;inputs[id]=v;return v===''?null:Number(v)}),val='Awaiting counts';if(a!==null&&b!==null){if(!Number.isSafeInteger(a)||!Number.isSafeInteger(b)||a<=0||b<0||b>a)val='Check counts';else {rates.push(b/a);val=nf(100*b/a,2)+'%'}}html+='<div>'+k+' · Click rate<b>'+val+'</b></div>'}if(rates.length===2)html+='<div>B minus A<b>'+nf(100*(rates[1]-rates[0]),2)+' percentage points</b></div>';$('#results').innerHTML=html}
+// Always compare two visible recipes. Filters can leave a single option.
+let left='M06', right='M07';
+function recipePanel(a){
+  if(a.length<2)return wrap('Compare recipes','<p class="small">Only one drink matches. Lower the minimum protein or reset the filters.</p>');
+  if(!a.some(d=>d.id===left))left=a[0].id;
+  if(!a.some(d=>d.id===right)||right===left)right=a.find(d=>d.id!==left).id;
+  const labels=a.map(d=>[d.id,d.name]);
+  const picker=(id,title,selected)=>'<label>'+title+'<select id="'+id+'">'+opts(labels,selected)+'</select></label>';
+  return wrap('Compare recipes','<div class="duel">'+picker('first','A',left)+picker('second','B',right)+
+    '<div id="changes" aria-live="polite">'+contrast()+'</div></div>');
+}
+function contrast(){
+  const a=byid(left),b=byid(right);
+  const rows=[['Sugar','sugar','g'],['Caffeine','caff','mg'],['Calories','kcal','kcal'],['Protein','protein','g']];
+  if(a.id===b.id)return '<p class="small">Choose two different drinks.</p>';
+  return '<div class="compareline small"><span></span><span>A</span><span>B</span><span>B − A</span></div>'+
+    rows.map(([name,k,unit])=>{
+      const diff=b[k]-a[k];
+      return '<div class="compareline"><span>'+name+'</span><span>'+a[k]+'</span><span>'+b[k]+'</span><b>'+(diff>0?'+':'')+diff+' '+unit+'</b></div>';
+    }).join('');
+}
+
+// Wilson score limits for each rate, combined as a Newcombe interval for B minus A.
+function wilson(k,n){
+  const z=1.95996398454, p=k/n, den=1+z*z/n;
+  const centre=(p+z*z/(2*n))/den;
+  const width=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/den;
+  return {p,low:centre-width,high:centre+width};
+}
+function calc(){
+  const estimates=[];
+  let html='';
+  for(const arm of ['A','B']){
+    const [n,k]=['v'+arm,'c'+arm].map(id=>{
+      inputs[id]=$('#'+id).value;
+      return inputs[id]===''?null:Number(inputs[id]);
+    });
+    let label='Awaiting counts';
+    if(n!==null&&k!==null){
+      if(!Number.isSafeInteger(n)||!Number.isSafeInteger(k)||n<=0||k<0||k>n)label='Check counts';
+      else {estimates.push(wilson(k,n));label=nf(100*k/n,2)+'%'}
+    }
+    html+='<div>'+arm+' · Click rate<b>'+label+'</b></div>';
+  }
+  $('#interval').textContent='';
+  if(estimates.length===2){
+    const [a,b]=estimates, delta=b.p-a.p;
+    const low=delta-Math.hypot(b.p-b.low,a.high-a.p);
+    const high=delta+Math.hypot(b.high-b.p,a.p-a.low);
+    html+='<div>B minus A<b>'+nf(100*delta,2)+' percentage points</b></div>';
+    $('#interval').textContent='Approximate 95% interval for the difference, in percentage points, is '+nf(100*low,2)+' to '+nf(100*high,2)+'. '+
+      (low<=0&&high>=0?'The direction is uncertain. ':'')+'Assumes independent assignments and one planned analysis.';
+  }
+  $('#results').innerHTML=html;
+}
+
 const tidy=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),filtered=()=>flt().filter(x=>(!cat||x.cat===cat)&&tidy(x.name+' '+x.cat+' '+x.id).includes(tidy(search.trim()))).sort((a,b)=>direction*(typeof a[sort]==='string'?a[sort].localeCompare(b[sort]):a[sort]-b[sort]));
 function dataPage(){
  $('main').innerHTML=head('Drink directory','All values are for standard U.S. Grande recipes. Tap a drink to check its source.')+'<div class="panel"><div class="datafilter"><div class="controls"><label>Find a drink<input type="search" id="look" placeholder="Name or ID" value="'+esc(search)+'"></label><label>Category<select id="cat">'+opts([['','All categories'],...uniq(menu.map(z=>z.cat)).map(x=>[x,x])],cat)+'</select></label>'+selectPrep()+pRange()+'</div><div class="actions">'+rButton+'<button id="export" class="btn">Export CSV</button></div></div><div id="finder"></div></div>';list()
@@ -132,12 +192,12 @@ function list(){let d=filtered();$('#pv').textContent=minP+' g';$('#export').dis
 function sources(){
  $('main').innerHTML=head('Data & sources','Reviewed 21 December 2026 · Independent study by Saimun Rahman Sunny')+'<div class="grid"><div class="two"><section class="panel copy"><h2>Which drinks are included?</h2><p>33 selected U.S. Grande recipes from seven groups. Each recipe has one vote in the averages. A drink’s caffeine content does not indicate how often it sells. Values change with customisation.</p><p><button class="link" data-clear="data">Open the 33 product sources</button></p></section><section class="panel copy"><h2>How the numbers reconcile</h2><p>FY26 ended on 27 September 2026. Reported consolidated revenue was $37,910.6M. Rounded quarterly figures sum to $37,910.5M. Annual charts use the published full-year value. The store ring counts locations, including licensed stores.</p></section></div>'+
  '<div class="panel"><h2>Source register</h2><ul class="footnotes">'+DB.sources.map(x=>'<li><a target="_blank" rel="noopener noreferrer" href="'+x.URL+'">'+x.ID+' &nbsp; '+x.Title+'</a><span>'+x.Scope+'</span></li>').join('')+'</ul></div>'+
- '<div class="actions"><button class="link" data-export="menu">All drinks CSV</button><button data-export="stores" class="link">Store counts CSV</button><button data-export="sources" class="link">References CSV</button><a class="link" href="Starbucks-Casebook.pdf" target="_blank">Casebook PDF</a></div><p class="small">Illustrative drink images were generated with AI. Starbucks owns its trademarks. This concept has no connection to Starbucks or its internal reporting. No paid campaign was run. Font: DM Sans (SIL Open Font License).</p></div>'
+ '<div class="actions"><button class="link" data-export="menu">All drinks CSV</button><button data-export="stores" class="link">Store counts CSV</button><button data-export="sources" class="link">References CSV</button><a class="link" href="https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/blob/main/marketing-portfolio/starbucks/Starbucks-Casebook.pdf" target="_blank">Casebook PDF</a></div><p class="small">Illustrative drink images were generated with AI. Starbucks owns its trademarks. This concept has no connection to Starbucks or its internal reporting. No paid campaign was run. Font: DM Sans (SIL Open Font License).</p></div>'
 }
 function csv(arr,n){if(!arr.length)return;let s=[Object.keys(arr[0]),...arr.map(x=>Object.values(x))].map(a=>a.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+s],{type:'text/csv;charset=utf-8'}));a.download='Starbucks-'+n+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
 function render(){all('nav [data-go]').forEach(el=>el.setAttribute('aria-current',el.dataset.go===page?'page':'false'));({menu:drawMenu,sales,campaign,compare,data:dataPage,sources})[page]()}
 function go(p){page=Object.hasOwn(tabs,p)?p:'menu';if(location.hash!=='#'+page)try{history.replaceState(null,'','#'+page)}catch(e){location.hash=page};render();window.scrollTo(0,0)}
-function clear(){prep=cat=search='';minP=0;sort='name';direction=1;primary='cal'}
+function clear(){left='M06';right='M07';prep=cat=search='';minP=0;sort='name';direction=1;primary='cal'}
 $('nav .group').innerHTML=Object.entries(tabs).map(([k,n])=>'<button data-go="'+k+'">'+n+'</button>').join('');
 document.addEventListener('click',ev=>{let b=ev.target.closest('button');if(!b)return;let d=b.dataset;if(d.go)go(d.go);
  else if(b.id==='reset'||d.clear!==undefined){clear();go(d.clear||page)}
@@ -145,7 +205,11 @@ document.addEventListener('click',ev=>{let b=ev.target.closest('button');if(!b)r
  else if(d.variant){version=d.variant;compare()} else if(d.year){showYear=+d.year;sales()}
  else if(d.sort){let pos=$('.scroll').scrollLeft;direction=sort===d.sort?-direction:typeof menu[0][d.sort]==='number'?-1:1;sort=d.sort;list();$('.scroll').scrollLeft=pos}
  else if(d.export)csv(DB[d.export],d.export);else if(b.id==='export')csv(filtered(),'selection');else if(b.id==='clean'){inputs={};all('#tests input').forEach(x=>x.value='');calc()}});
-document.addEventListener('change',ev=>{let {id,value}=ev.target;if(id==='prep'){prep=value;page==='menu'?updateMenu():list()}if(id==='primary'){primary=value;updateMenu()}if(id==='cat'){cat=value;list()}});
+document.addEventListener('change',ev=>{let {id,value}=ev.target;if(id==='first'||id==='second'){
+  if(id==='first')left=value;else right=value;
+  $('#changes').innerHTML=contrast();
+}
+if(id==='prep'){prep=value;page==='menu'?updateMenu():list()}if(id==='primary'){primary=value;updateMenu();$('#primary').focus({preventScroll:true})}if(id==='cat'){cat=value;list()}});
 document.addEventListener('input',ev=>{const {id,value}=ev.target;if(id==='minP'){minP=+value;page==='menu'?updateMenu():list()}if(id==='look'){search=value;list()}if(ev.target.closest('#tests'))calc()});
 let ww=innerWidth;window.addEventListener('resize',()=>{if(innerWidth!==ww&&['menu','sales'].includes(page))render();ww=innerWidth});
 window.addEventListener('hashchange',()=>go(location.hash.slice(1)));page=Object.hasOwn(tabs,location.hash.slice(1))?location.hash.slice(1):'menu';render();

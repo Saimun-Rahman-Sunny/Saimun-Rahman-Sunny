@@ -4,9 +4,11 @@
 
 A seven-day awareness campaign for people who have moved from the UK to Europe and lost track of an old workplace pension provider.
 
-[Read the campaign plan](Campaign-Plan.pdf) · [View the LinkedIn carousel](LinkedIn-Carousel.pdf) · [Open the reader checklist](Checklist.pdf)
+[Try the interactive checklist](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/pension-campaign/Checklist.html) · [Read the pilot brief](Pilot.md) · [Read the campaign plan](Campaign-Plan.pdf) · [View the LinkedIn carousel](LinkedIn-Carousel.pdf) · [Open the reader checklist](Checklist.pdf)
 
 [![New Address, Old Pension campaign cover](cover.png)](Campaign-Plan.pdf)
+
+Open the downloaded HTML in a browser. Tick the four steps, open the GOV.UK contact finder or print the page. The checklist asks for no personal data. The [pilot brief](Pilot.md) includes launch copy, campaign tags, an approval step and a proposed measurement plan.
 
 ## The audience
 

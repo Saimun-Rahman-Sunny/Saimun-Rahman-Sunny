@@ -1,0 +1,45 @@
+// Optional measures for the existing Marketing Team Data model.
+// Define each measure separately in Power BI Desktop. Set rates to percentage.
+// These reuse the deduplicated base measures in DAX-Measures.txt.
+
+Revenue per acquisition =
+DIVIDE([Total Revenue], [Total Customers])
+
+Lead to customer rate =
+DIVIDE([Total Customers], [Total Leads])
+
+Share of selected spend =
+DIVIDE(
+    [TOTAL AD SPEND],
+    CALCULATE([TOTAL AD SPEND], ALLSELECTED('Channel'[Channel_Name]))
+)
+
+Share of selected customers =
+DIVIDE(
+    [Total Customers],
+    CALCULATE([Total Customers], ALLSELECTED('Channel'[Channel_Name]))
+)
+
+Acquisition share gap =
+VAR SpendShare = [Share of selected spend]
+VAR CustomerShare = [Share of selected customers]
+RETURN
+    IF(
+        NOT ISBLANK(SpendShare) && NOT ISBLANK(CustomerShare),
+        CustomerShare - SpendShare
+    )
+
+// Calander is the spelling used in the original report.
+Spend growth YoY =
+VAR SelectedYear = SELECTEDVALUE('Calander Table'[Year])
+VAR PreviousSpend =
+    CALCULATE(
+        [TOTAL AD SPEND],
+        REMOVEFILTERS('Calander Table'[Year]),
+        'Calander Table'[Year] = SelectedYear - 1
+    )
+RETURN
+    IF(
+        NOT ISBLANK(SelectedYear) && NOT ISBLANK([TOTAL AD SPEND]),
+        DIVIDE([TOTAL AD SPEND] - PreviousSpend, PreviousSpend)
+    )

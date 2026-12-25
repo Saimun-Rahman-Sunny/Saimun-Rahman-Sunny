@@ -2,15 +2,17 @@
 
 **Saimun Rahman Sunny** · Digital marketing and Power BI · December 2026
 
-[Read the case study](Starbucks-Casebook.pdf) · [Watch the 18-second video](Creative/Iced-Coffee-Edit.mp4?raw=true) · [Browse the Power BI project](PowerBI/) · [Check the data](Data/Notes.md)
+[Download the interactive dashboard](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/raw/refs/heads/main/marketing-portfolio/starbucks/Dashboard.html) · [Read the case study](Starbucks-Casebook.pdf) · [Watch the 18-second video](Creative/Iced-Coffee-Edit.mp4?raw=true) · [Browse the Power BI project](PowerBI/) · [Check the data](Data/Notes.md)
 
 **Which has more caffeine, an iced latte or a caramel macchiato?** Starbucks lists about 150 mg for both standard U.S. Grande recipes. The difference is easier to spot in the sugar column. The latte has 11 g and the macchiato has 34 g.
 
 That comparison is the starting point for a guide to choosing an iced coffee. The project combines a public-data dashboard with a two-week campaign proposal for U.S. college students aged 18+ and early-career adults.
 
-[![Dashboard showing 33 Grande drinks, nutritional averages, a global store breakdown and five featured coffees and refreshers](Preview.png)](Starbucks-Casebook.pdf)
+[![Total sugar in three iced drinks](Overview.svg)](Starbucks-Casebook.pdf)
 
-*Dashboard overview with all preparations selected. The interactive versions run in a browser or Power BI Desktop.*
+**Two-minute demo** · Open the saved HTML. Choose **Iced** and compare the latte with the macchiato. Select another pair from the filtered list to see both values and the difference. Switch the category chart from calories to sugar. The store footprint and quarterly revenue are on **Sales**. The [original concept preview](Preview.png) and casebook document the earlier layout.
+
+The **Campaign** worksheet accepts unique visitors and unique clickers per variant. It reports the difference in percentage points and an approximate 95% interval using Wilson limits combined with the Newcombe method. Plan the sample size and end date before launch. An interval that includes zero leaves the direction uncertain.
 
 ## What the numbers show
 
@@ -38,7 +40,7 @@ The pilot has not run. The worksheet starts blank. Purchase attribution would re
 
 ## Run locally
 
-Download the [repository ZIP](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/archive/refs/heads/main.zip) and extract it. Open the **marketing-portfolio/starbucks** folder. To download only this project with Git, use the following commands.
+The standalone dashboard download above is sufficient for the interactive analysis. For the full project, download the [repository ZIP](https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny/archive/refs/heads/main.zip) and extract it. Open the **marketing-portfolio/starbucks** folder. To download only this project with Git, use the following commands.
 
 ```bash
 git clone --filter=blob:none --sparse https://github.com/Saimun-Rahman-Sunny/Saimun-Rahman-Sunny.git
@@ -55,7 +57,7 @@ cd marketing-portfolio/starbucks
 
 Use Power BI Desktop on Windows with support for Power BI projects and the enhanced report format. Open **PowerBI/Starbucks.pbip** in the extracted folder. Keep both sibling folders with it. Enable the project and enhanced report format options if your version lists them under Preview features. Refresh in Desktop to populate the model. You can then use Save As to create a PBIX copy.
 
-The 4 report pages contain 37 native visuals. The five Power Query tables use typed, embedded snapshots of the data. There are 37 DAX measures. The revenue and menu tables are deliberately separate because a company-wide sales figure cannot be assigned to individual recipes. Change a snapshot in Power Query's Advanced Editor to update the model. Editing a CSV alone will not refresh either dashboard.
+The 4 report pages contain 37 native visuals. The five Power Query tables use typed, embedded snapshots of the data. There are 37 DAX measures. The revenue and menu tables are deliberately separate because a company-wide sales figure cannot be assigned to individual recipes. Change a snapshot in Power Query's Advanced Editor to update the model. Editing a CSV alone will not refresh either dashboard. Run the snapshot checks below before updating data. The calorie comparison uses a column chart because the categories are discrete.
 
 Charts, cards and slicers are native Power BI objects. The branding, frames, decorative labels and campaign mock-up use page backgrounds. The featured row in Power BI stays fixed so each picture matches its measure. The web edition changes its featured selection with the filters. The web edition also has the comparison page, source directory and creative downloads. It runs separately from the Power BI project.
 
@@ -80,8 +82,10 @@ The report definitions passed schema and field checks. Power BI Desktop was unav
 Run the following from the project folder with Python 3. The script uses the standard library and an in-memory SQLite database.
 
 ```bash
-python Data/Check-Data.py
+python Data/Sync.py
 ```
+
+The script checks all six embedded HTML datasets and the five Power Query tables against the CSVs. It calls [Check-Data.py](Data/Check-Data.py) first. For reviewed corrections with the same fields and record counts, run `python Data/Sync.py --write` then rerun the checks. Review any changed benchmark, copy, creative or historical claim separately.
 
 The checks cover menu averages, the iced filter, the three recipe differences, FY2026 store totals, and reconciliation of revenue breakdowns. The published annual total exceeds the sum of rounded FY2026 quarters by $0.1 million.
 

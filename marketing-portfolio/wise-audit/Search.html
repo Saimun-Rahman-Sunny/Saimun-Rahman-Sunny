@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search opportunities · Independent Wise audit</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6ef;color:#15342e;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header div{width:min(1160px,93%);margin:auto}
+header{background:#11362d;color:white;padding:20px 0}
+header div,.flex,.inputs{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header b{color:#d6f8aa;letter-spacing:.08em;font-size:13px}
+h1,h2,p{margin:0}h1{font-size:clamp(34px,4vw,52px);line-height:1.1;letter-spacing:-.04em;margin:28px 0 9px}
+h2{font-size:20px;letter-spacing:-.5px}
+small,.sub,footer{font-size:13px;color:#53665e}header small{color:#d6e3df}
+button,select,input,.load{min-height:40px;padding:9px 13px;border:1px solid #becabc;border-radius:9px;background:white;font:inherit;color:inherit;font-size:14px}
+button,.load,select,summary{cursor:pointer;font-weight:630}.load,button.strong{background:#154538;color:white}.load{position:relative}
+input[type=file]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+input[type=number]{max-width:115px}
+:focus-visible,.load:focus-within{outline:3px solid #f8b752;outline-offset:2px}
+.controls,.panel,.card{border:1px solid #dce1d6;background:white;padding:19px 23px;border-radius:16px;min-width:0}
+.controls{margin:23px 0 15px}.inputs{justify-content:start;font-size:13px}
+.inputs label{display:grid;gap:4px;font-weight:600}.inputs{align-items:end}
+#status{margin-top:12px;border-top:1px solid #dce1d6;padding-top:12px;font-size:14px}
+.cards{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:15px}
+.card b{display:block;font-size:clamp(20px,2.4vw,31px);letter-spacing:-.7px;overflow-wrap:anywhere}.card:last-child{background:#dff5b9}
+.scroll{overflow:auto;max-height:465px;margin-top:14px}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:14px}
+th,td{white-space:nowrap;border-bottom:1px solid #e7ebdf;padding:13px 10px}
+th{position:sticky;top:0;color:#4e665f;background:#f3f6ee;font-size:12px;z-index:1}
+td:first-child,th:first-child,td:last-child,th:last-child{text-align:left}
+td:first-child{white-space:normal;min-width:202px;max-width:340px;overflow-wrap:anywhere;font-weight:550}
+td:last-child{font-size:13px;color:#225747}.bar{height:5px;background:#e1e8dc;border-radius:3px;margin-top:6px}
+.bar span{display:block;height:100%;background:#287560}
+#first{margin-bottom:11px}.plan{margin-top:15px;display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.example{background:#10392e;color:white}.example p{font-size:20px;letter-spacing:-.45px;margin:9px 0}.example small{color:#d1efa8}.example span{color:#ccebaa;text-decoration:underline}
+footer{margin:20px 0 30px}details p{margin:10px 0}a{color:inherit}
+@media(max-width:690px){.cards,.plan{grid-template-columns:1fr 1fr}.plan{grid-template-columns:1fr}.panel,.controls,.card{padding:14px}.inputs{gap:10px}.inputs label,.inputs button{flex-grow:1;min-width:0}.inputs input,.inputs select{width:100%;max-width:100%}.inputs label:not(.load){max-width:100%}header small{display:none}td:first-child{min-width:150px}.card small{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div><b>ORGANIC SEARCH &nbsp; / &nbsp; UK → INDIA</b><small>Independent audit · Saimun Rahman Sunny</small></div></header>
+<main>
+<h1>Which questions deserve a better answer?</h1>
+<p>Review search queries by visibility, click rate and position. Try a change in expected CTR to size a possible opportunity.</p>
+<section class="controls">
+<div class="inputs">
+<label class="load">Open Queries.csv<input type="file" accept=".csv,text/csv" id="load"></label>
+<label>Minimum impressions<input type="number" min="0" step="1" value="50" id="min"></label>
+<label>Target CTR (%)<input type="number" min="0" max="100" value="5" step="0.1" id="target"></label>
+<label>Position band<select id="band"><option value="">All positions</option><option value="top">1–3</option><option value="near">Over 3 to 10</option><option value="far">Over 10</option></select></label>
+<label>Query contains<input type="search" id="term" placeholder="e.g. UPI"></label>
+<button id="restore">Reset demo</button></div>
+<p id="status" role="status"></p>
+</section>
+<div id="cards" class="cards"></div>
+<section class="panel">
+<div class="flex"><h2>Search opportunities</h2><button class="strong" id="save">Export shortlist</button></div>
+<p id="first" aria-live="polite"></p>
+<div class="scroll" tabindex="0"><table>
+<thead><tr><th>Query</th><th>Impressions</th><th>Clicks</th><th>CTR</th><th>Position</th><th>Potential extra clicks</th><th>Next check</th></tr></thead>
+<tbody></tbody>
+</table></div>
+</section>
+<div class="plan"><section class="panel example"><small>WISE AUDIT &nbsp; / &nbsp; PROPOSED VARIANT</small>
+<p>Sending money to India? Check what to ask the recipient before you begin.</p>
+<span>What recipient details do I need?</span></section>
+<section class="panel"><h2>Measure the next step</h2><p>Test a shortcut to the recipient FAQ beside the calculator. Randomly split eligible visitors and compare how many finish entering details. Check completed transfers and support contacts as safeguards. An increase in FAQ clicks alone would leave the question open.</p></section></div>
+<footer><details><summary>Data requirements and limitations</summary>
+<p>Use an English Search Console query export with columns Top queries (or Query), Clicks, Impressions and Position. UTF-8, comma-separated, one row per query, decimal points, up to 10,000 rows and 3 MB. Export a single page, market, device and date range for comparable observations. The file stays in this tab. No results are saved unless you export them.</p>
+<p>CTR is clicks divided by impressions. Potential extra clicks are the positive gap between target clicks and recorded clicks, holding impressions fixed. Rows are ranked on unrounded gaps. Totals round after summing. Target CTR is your assumption. Actual CTR varies by brand, search intent and page position. Average position can hide variation. Low-rank queries need a relevance review before a title change.</p>
+<p>The displayed table covers only supplied rows. Search Console can omit anonymised queries and truncate exports. Never use these totals to estimate complete site traffic. This demo contains invented values and does not represent Wise performance.</p>
+<a href="https://developers.google.com/search/docs/monitor-debug/bubble-chart-analysis">Google Search Central query analysis</a></details></footer>
+</main>
+<script>
+const demo = [
+  ['send money to india from uk',1240,19200,2.1],
+  ['what details do i need to send money to india',76,6800,4.2],
+  ['send money to india using upi',195,7200,5.4],
+  ['does a transfer need a bank account',64,2900,8.7],
+  ['send pounds to rupees',317,5100,3.1],
+  ['what is a upi id',182,5100,13.8],
+  ['what details does my family need',6,46,14.2]
+];
+const $=s=>document.querySelector(s), fmt=n=>n.toLocaleString('en-GB');
+let source=demo, current=[], request=0;
+function parse(text){
+  const data=[];
+  let row=[], cell='', quoted=false;
+  text=text.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n');
+  for(let i=0;i<=text.length;i++){
+    const c=i===text.length?'\n':text[i];
+    if(c==='"'){
+      if(quoted && text[i+1]==='"'){cell+='"';i++}
+      else quoted=!quoted;
+    }else if(!quoted && (c===','||c==='\n')){
+      row.push(cell.trim());cell='';
+      if(c==='\n'){if(row.some(Boolean))data.push(row);row=[]}
+    }else cell+=c;
+  }
+  if(quoted||data.length<2||data.length>10001)throw Error('Check the CSV quoting and row count.');
+  const headings=data.shift().map(x=>x.toLowerCase());
+  const fields=[['top queries','query','queries'],['clicks'],['impressions'],['position','average position']].map(names=>headings.findIndex(v=>names.includes(v)));
+  if(fields.includes(-1))throw Error('Use an English query CSV with Query, Clicks, Impressions and Position.');
+  const seen=new Set();
+  return data.map((r,i)=>{
+    const [q,c,n,p]=fields.map(j=>r[j]);
+    const val=s=>Number((s||'').replace(/,(?=\d{3}(?:,|$))/g,''));
+    const a=val(c),b=val(n),d=val(p);
+    if(!q||!c||!n||!p||r.length!==headings.length||!Number.isSafeInteger(a)||!Number.isSafeInteger(b)||
+       !Number.isFinite(d)||a<0||b<=0||a>b||d<1||seen.has(q.toLowerCase()))
+      throw Error('Check counts, position or a duplicate at data row '+(i+1)+'.');
+    seen.add(q.toLowerCase());return [q,a,b,d];
+  });
+}
+function rank(rows,minimum,rate,band,term){
+  return rows.filter(([q,c,n,p])=>n>=minimum&&q.toLowerCase().includes(term)&&
+    (!band||band===(p<=3?'top':p<=10?'near':'far'))).map(([q,c,n,p])=>{
+    const extra=Math.max(0,n*rate-c);
+    const action=extra===0?'Monitor':p>10?'Review intent and coverage':p>3?'Check page relevance':'Review title and snippet';
+    return {q,c,n,p,ctr:c/n,extra,action};
+  }).sort((a,b)=>b.extra-a.extra||b.n-a.n);
+}
+function draw(){
+  const controls=[$('#min'),$('#target')];
+  const ok=controls.every(x=>x.value!==''&&x.validity.valid);
+  current=ok?rank(source,+$('#min').value,+$('#target').value/100,$('#band').value,$('#term').value.trim().toLowerCase()):[];
+  $('#save').disabled=!current.length;
+  const total=k=>current.reduce((a,r)=>a+r[k],0);
+  const n=total('n'),c=total('c'),best=current[0];
+  $('#cards').innerHTML=[['Visible queries',fmt(current.length)],['Impressions',fmt(n)],['Weighted CTR',n?(100*c/n).toFixed(2)+'%':'—'],['Scenario clicks gained',fmt(Math.round(total('extra')))]].map(([k,v])=>'<div class="card"><small>'+k+'</small><b>'+v+'</b></div>').join('');
+  $('#first').textContent=!ok?'Enter valid thresholds.':!best?'No matching queries.':best.extra<0.5?'No query has a rounded gap of one click.':'First review “'+best.q+'”. '+best.action+'.';
+  const tbody=$('tbody');tbody.replaceChildren();
+  for(const r of current){
+    const tr=document.createElement('tr');
+    [r.q,fmt(r.n),fmt(r.c),(100*r.ctr).toFixed(2)+'%',r.p.toFixed(1),fmt(Math.round(r.extra)),r.action].forEach((v,i)=>{
+      const td=document.createElement('td');td.textContent=v;
+      if(i===5&&best.extra>0){
+        const bar=document.createElement('div');bar.className='bar';
+        const fill=document.createElement('span');fill.style.width=100*r.extra/best.extra+'%';bar.append(fill);td.append(bar);
+      }
+      tr.append(td);
+    });
+    tbody.append(tr);
+  }
+}
+$('#load').onchange=async e=>{
+  const file=e.target.files[0];if(!file)return;
+  const ticket=++request;
+  try{
+    if(file.size>3000000)throw Error('Choose a file under 3 MB.');
+    const data=parse(await file.text());if(ticket!==request)return;
+    source=data;$('#status').textContent='Local file · '+fmt(data.length)+' rows · Scenario only. The example below remains the Wise proposal.';draw();
+  }catch(error){
+    if(ticket===request)$('#status').textContent=error.message+' Previous '+(source===demo?'demo':'local')+' data still shown.';
+  }
+  e.target.value='';
+};
+function safeField(v){
+  let s=String(v);
+  if(/^[=+@-]/.test(s.trim()))s="'"+s;
+  return '"'+s.replaceAll('"','""')+'"';
+}
+$('#save').onclick=()=>{
+  const lines=['Query,Clicks,Impressions,Position,CTR_pct,Target_pct,Potential_clicks,Next_check,Source'];
+  for(const r of current)lines.push([r.q,r.c,r.n,r.p,(r.ctr*100).toFixed(3),$('#target').value,r.extra.toFixed(2),r.action,source===demo?'Synthetic':'Imported'].map(safeField).join(','));
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='query-review.csv';a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+for(const id of ['#min','#target','#band','#term'])$(id).oninput=draw;
+$('#restore').onclick=()=>{
+  request++;source=demo;$('#min').value='50';$('#target').value='5';$('#term').value='';$('#band').value='';
+  $('#status').textContent='Synthetic demo · No Wise traffic data · Target CTR is an assumption. Local CSV files stay in your browser.';draw();
+};
+$('#restore').click();
+</script></body></html>
